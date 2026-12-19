@@ -1,5 +1,5 @@
-site_name: DDFR Backend Documentation
-site_description: Official documentation for DDFR backend API
+site_name: DDFR Face Recognition Service
+site_description: Documentation for the DDFR face recognition API
 site_author: DDFR Team
 
 repo_url: https://github.com/fdemusso/DDFR
@@ -34,7 +34,7 @@ plugins:
   - mkdocstrings:
       handlers:
         python:
-          paths: [backend]
+          paths: ['.']
           options:
             docstring_style: google
             docstring_options:
@@ -64,6 +64,7 @@ markdown_extensions:
 
 nav:
   - Home: index.md
+  - Audit: audit.md
   - Configuration:
     - Configuration: config/config.md
   - API:
@@ -76,7 +77,5 @@ nav:
     - Person: models/person.md
   - Utils:
     - Constants: utils/constants.md
-    - Image Validation: utils/img.md
-  - Scripts:
-    - Insert Data: scripts/insertdata.md
+    - Image: utils/img.md
 

@@ -1,8 +1,5 @@
-# Include tutte le dipendenze base
 -r base.txt
 
-# ONNX Runtime per DirectML (Windows AMD/Intel)
-onnxruntime-directml>=1.16.0
-
-# Elaborazione numerica
-faiss-cpu==1.7.4
+# Windows AMD/Intel GPUs via DirectML (falls back to CPU)
+onnxruntime-directml>=1.20
+faiss-cpu>=1.8

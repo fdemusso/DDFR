@@ -1,6 +1,5 @@
-# Include tutte le dipendenze base
 -r base.txt
 
-# ONNX Runtime standard (supporta Apple Silicon con CoreML)
-onnxruntime>=1.16.0
-faiss-cpu==1.7.4
+# Apple Silicon: the standard wheel ships the CoreML execution provider
+onnxruntime>=1.20
+faiss-cpu>=1.8

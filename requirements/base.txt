@@ -1,27 +1,18 @@
-# Per il riconoscimento facciale (insightface invece di face_recognition)
-insightface>=0.7.3
+# Face detection + 512-d ArcFace embeddings (pure-Python wheel since 2.x)
+insightface>=2.2,<3
 
-# Per la gestione immagini
-Pillow>=10.0.0
-pillow-heif>=0.13.0
+# Image handling (HEIC from phones included) and numerics
+Pillow>=10.0
+pillow-heif>=1.0
+numpy>=1.26
+opencv-python>=4.10
 
-# Elaborazione immagini e numerica
-numpy>=1.24.0,<2.0.0
-opencv-python>=4.8.0,<4.9.0
+# HTTP / WebSocket API
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
 
-# Per FastAPI e server ASGI
-fastapi>=0.104.0
-uvicorn[standard]>=0.24.0
-python-multipart>=0.0.6
-
-# Database e gestione ambiente
-pymongo>=4.6.0
-python-dotenv>=1.0.0
-
-# Pydantic per modelli e configurazione
-pydantic>=2.5.0
-pydantic-settings>=2.1.0
-
-# Per garantire compatibilità e installazione pulita
-wheel>=0.42.0
-setuptools>=68.0.0
+# MongoDB and configuration
+pymongo>=4.8
+pydantic>=2.8
+pydantic-settings>=2.4

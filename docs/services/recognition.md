@@ -6,6 +6,10 @@ Face detection and recognition engine using InsightFace and FAISS.
 
 ::: app.services.recognition.FaceEngine
 
+## Identification
+
+::: app.services.identification
+
 
 
 

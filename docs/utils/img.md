@@ -1,10 +1,8 @@
-# Image Validation Utility
+# Image Utilities
 
-Image validation and conversion utility.
+In-memory image decoding (JPEG, PNG, HEIC, ... with EXIF orientation). Nothing is written to disk.
 
-## ImgValidation Class
-
-::: app.utils.img.ImgValidation
+::: app.utils.img
 
 
 

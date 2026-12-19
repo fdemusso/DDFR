@@ -1,8 +1,5 @@
-# Include tutte le dipendenze base
 -r base.txt
 
-# ONNX Runtime per GPU NVIDIA (CUDA)
-onnxruntime-gpu>=1.16.0
-
-# Elaborazione numerica
-faiss-gpu==1.7.4
+# NVIDIA GPU (CUDA). faiss-gpu is no longer published on PyPI; use the CUDA 12 build.
+onnxruntime-gpu>=1.20
+faiss-gpu-cu12>=1.8
