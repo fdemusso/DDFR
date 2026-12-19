@@ -15,6 +15,7 @@ services:
       start_period: 10s
 
   face-service:
+    image: ${DDFR_IMAGE:-ghcr.io/fdemusso/ddfr:latest}
     build: .
     container_name: ddfr_face_service
     restart: unless-stopped
