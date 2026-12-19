@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Official documentation for DDFR backend API">
+        <meta name="description" content="Documentation for the DDFR face recognition API">
       
       
         <meta name="author" content="DDFR Team">
@@ -23,18 +23,18 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
-        <title>Routes - DDFR Backend Documentation</title>
+        <title>Routes - DDFR Face Recognition Service</title>
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -55,7 +55,7 @@
     
       <link rel="stylesheet" href="../../assets/_mkdocstrings.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -80,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#rest-api-routes" class="md-skip">
+        <a href="#rest-api" class="md-skip">
           Skip to content
         </a>
       
@@ -94,7 +94,7 @@
 
 <header class="md-header" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="../.." title="DDFR Backend Documentation" class="md-header__button md-logo" aria-label="DDFR Backend Documentation" data-md-component="logo">
+    <a href="../.." title="DDFR Face Recognition Service" class="md-header__button md-logo" aria-label="DDFR Face Recognition Service" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -108,7 +108,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            DDFR Backend Documentation
+            DDFR Face Recognition Service
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -245,6 +245,25 @@
   
   
   
+    <li class="md-tabs__item">
+      <a href="../../audit/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Audit
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
     
     
       <li class="md-tabs__item">
@@ -342,26 +361,6 @@
   
 
       
-        
-  
-  
-  
-  
-    
-    
-      <li class="md-tabs__item">
-        <a href="../../scripts/insertdata/" class="md-tabs__link">
-          
-  
-  
-  Scripts
-
-        </a>
-      </li>
-    
-  
-
-      
     </ul>
   </div>
 </nav>
@@ -384,13 +383,13 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="../.." title="DDFR Backend Documentation" class="md-nav__button md-logo" aria-label="DDFR Backend Documentation" data-md-component="logo">
+    <a href="../.." title="DDFR Face Recognition Service" class="md-nav__button md-logo" aria-label="DDFR Face Recognition Service" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
 
     </a>
-    DDFR Backend Documentation
+    DDFR Face Recognition Service
   </label>
   
     <div class="md-nav__source">
@@ -440,6 +439,33 @@
   
   
   
+    <li class="md-nav__item">
+      <a href="../../audit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
     
     
     
@@ -456,10 +482,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
         
           
-          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
             
   
   
@@ -477,8 +503,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -548,10 +574,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
         
           
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
             
   
   
@@ -569,8 +595,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_3">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -647,10 +673,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#overview" class="md-nav__link">
+  <a href="#errors" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Overview
+        Errors
       
     </span>
   </a>
@@ -658,10 +684,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#base-url" class="md-nav__link">
+  <a href="#authentication" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Base URL
+        Authentication
       
     </span>
   </a>
@@ -669,10 +695,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#cors-configuration" class="md-nav__link">
+  <a href="#endpoint-summary" class="md-nav__link">
     <span class="md-ellipsis">
       
-        CORS Configuration
+        Endpoint summary
       
     </span>
   </a>
@@ -680,34 +706,431 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#endpoints" class="md-nav__link">
+  <a href="#reference" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Endpoints
+        Reference
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Endpoints">
+    <nav class="md-nav" aria-label="Reference">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#health-check" class="md-nav__link">
+  <a href="#get-health" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Health Check
+        GET /health
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Health Check">
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get-apistatus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GET /api/status
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get-apipeople" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GET /api/people
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get-apipeopleid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GET /api/people/{id}
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#post-apipeople-multipartform-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        POST /api/people — multipart/form-data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#post-apipatient-multipartform-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        POST /api/patient — multipart/form-data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#patch-apipeopleid-json" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PATCH /api/people/{id} — JSON
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete-apipeopleidphotosphoto_id" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DELETE /api/people/{id}/photos/{photo_id}
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#put-apipeopleidprofile-json" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PUT /api/people/{id}/profile — JSON
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get-apimeta-post-apireload" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GET /api/meta · POST /api/reload
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#post-apipeopleidphotos-multipartform-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        POST /api/people/{id}/photos — multipart/form-data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete-apipeopleid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DELETE /api/people/{id}
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#post-apiidentify-multipartform-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        POST /api/identify — multipart/form-data
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CORS
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#code-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Code reference
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#app.routers.route" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        route
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="route">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#get" class="md-nav__link">
+  <a href="#app.routers.route-classes" class="md-nav__link">
     <span class="md-ellipsis">
       
-        GET /
+        Classes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Classes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.PersonUpdate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PersonUpdate
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Functions:
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Functions:">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.add_photos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        add_photos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.create_patient" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        create_patient
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.create_person" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        create_person
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.delete_person" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_person
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.delete_photo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_photo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.delete_profile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_profile
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.get_patient" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_patient
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.get_person" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_person
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.get_profile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_profile
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.get_status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_status
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.health" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        health
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.identify" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        identify
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.list_people" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        list_people
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.meta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        meta
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.put_profile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        put_profile
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.reload_gallery" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        reload_gallery
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.require_api_key" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        require_api_key
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.update_person" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_person
       
     </span>
   </a>
@@ -721,39 +1144,6 @@
         
       </ul>
     </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#api-reference" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        API Reference
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#app.routers.route.router" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        router
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#app.routers.route.home" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        home
-      
-    </span>
-  </a>
   
 </li>
       
@@ -823,10 +1213,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
         
           
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
   
@@ -844,8 +1234,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -940,10 +1330,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
         
           
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
             
   
   
@@ -961,8 +1351,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1029,10 +1419,10 @@
         
           
         
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
             
   
   
@@ -1050,8 +1440,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1103,96 +1493,7 @@
   <span class="md-ellipsis">
     
   
-    Image Validation
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-          
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
-        
-          
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Scripts
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Scripts
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../scripts/insertdata/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Insert Data
+    Image
   
 
     
@@ -1240,10 +1541,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#overview" class="md-nav__link">
+  <a href="#errors" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Overview
+        Errors
       
     </span>
   </a>
@@ -1251,10 +1552,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#base-url" class="md-nav__link">
+  <a href="#authentication" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Base URL
+        Authentication
       
     </span>
   </a>
@@ -1262,10 +1563,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#cors-configuration" class="md-nav__link">
+  <a href="#endpoint-summary" class="md-nav__link">
     <span class="md-ellipsis">
       
-        CORS Configuration
+        Endpoint summary
       
     </span>
   </a>
@@ -1273,34 +1574,431 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#endpoints" class="md-nav__link">
+  <a href="#reference" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Endpoints
+        Reference
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Endpoints">
+    <nav class="md-nav" aria-label="Reference">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#health-check" class="md-nav__link">
+  <a href="#get-health" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Health Check
+        GET /health
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Health Check">
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get-apistatus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GET /api/status
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get-apipeople" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GET /api/people
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get-apipeopleid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GET /api/people/{id}
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#post-apipeople-multipartform-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        POST /api/people — multipart/form-data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#post-apipatient-multipartform-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        POST /api/patient — multipart/form-data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#patch-apipeopleid-json" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PATCH /api/people/{id} — JSON
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete-apipeopleidphotosphoto_id" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DELETE /api/people/{id}/photos/{photo_id}
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#put-apipeopleidprofile-json" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PUT /api/people/{id}/profile — JSON
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get-apimeta-post-apireload" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GET /api/meta · POST /api/reload
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#post-apipeopleidphotos-multipartform-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        POST /api/people/{id}/photos — multipart/form-data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete-apipeopleid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DELETE /api/people/{id}
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#post-apiidentify-multipartform-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        POST /api/identify — multipart/form-data
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CORS
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#code-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Code reference
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#app.routers.route" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        route
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="route">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#get" class="md-nav__link">
+  <a href="#app.routers.route-classes" class="md-nav__link">
     <span class="md-ellipsis">
       
-        GET /
+        Classes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Classes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.PersonUpdate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PersonUpdate
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Functions:
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Functions:">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.add_photos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        add_photos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.create_patient" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        create_patient
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.create_person" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        create_person
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.delete_person" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_person
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.delete_photo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_photo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.delete_profile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_profile
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.get_patient" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_patient
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.get_person" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_person
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.get_profile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_profile
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.get_status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_status
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.health" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        health
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.identify" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        identify
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.list_people" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        list_people
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.meta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        meta
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.put_profile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        put_profile
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.reload_gallery" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        reload_gallery
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.require_api_key" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        require_api_key
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#app.routers.route.update_person" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_person
       
     </span>
   </a>
@@ -1314,39 +2012,6 @@
         
       </ul>
     </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#api-reference" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        API Reference
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#app.routers.route.router" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        router
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#app.routers.route.home" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        home
-      
-    </span>
-  </a>
   
 </li>
       
@@ -1370,61 +2035,363 @@
   
 
 
-<h1 id="rest-api-routes">REST API Routes</h1>
-<p>REST API endpoints for the DDFR face recognition application.</p>
-<h2 id="overview">Overview</h2>
-<p>The REST API provides standard HTTP endpoints for application interaction. Currently, the API includes a simple health check endpoint. Additional endpoints for person management and face recognition operations may be added in future versions.</p>
-<h2 id="base-url">Base URL</h2>
-<p>All API endpoints are prefixed with the application base URL:
-- Development: <code>http://localhost:8000</code>
-- Production: Configure via <code>APP_HOST</code> and <code>APP_PORT</code> environment variables</p>
-<h2 id="cors-configuration">CORS Configuration</h2>
-<p>The API is configured with CORS middleware that allows:
-- All origins (<code>*</code>)
-- All methods (<code>*</code>)
-- All headers (<code>*</code>)
-- Credentials enabled</p>
-<p>This configuration is suitable for development. For production, consider restricting allowed origins.</p>
-<h2 id="endpoints">Endpoints</h2>
-<h3 id="health-check">Health Check</h3>
-<h4 id="get"><code>GET /</code></h4>
-<p>Returns a simple greeting message indicating the server is active.</p>
-<p><strong>Request:</strong>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">GET</span> <span class="nn">/</span> <span class="kr">HTTP</span><span class="o">/</span><span class="m">1.1</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="na">Host</span><span class="o">:</span> <span class="l">localhost:8000</span>
-</code></pre></div></p>
-<p><strong>Response:</strong>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="p">{</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="nt">&quot;message&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;Hello World&quot;</span>
-<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="p">}</span>
-</code></pre></div></p>
-<p><strong>Status Codes:</strong>
-- <code>200 OK</code>: Server is running and responding</p>
-<p><strong>Use Cases:</strong>
-- Health check for monitoring systems
-- Verify API server availability
-- Simple connectivity test</p>
-<h2 id="api-reference">API Reference</h2>
+<h1 id="rest-api">REST API</h1>
+<p>All endpoints below are served by the FastAPI service (default <code>http://localhost:8000</code>).
+Interactive OpenAPI docs are generated at <code>/docs</code> (Swagger UI) and <code>/redoc</code>.</p>
+<h2 id="errors">Errors</h2>
+<p>Every client error has the shape <code>{"detail": ...}</code>. Requests that fail validation (missing or out-of-range fields, malformed JSON) answer <code>400</code>, never <code>422</code>.</p>
+<h2 id="authentication">Authentication</h2>
+<p>Open by default. If <code>APP_API_KEY</code> is set, every endpoint except <code>GET /health</code> requires the header
+<code>X-API-Key: &lt;key&gt;</code> (<code>401</code> otherwise). The WebSocket takes <code>?api_key=&lt;key&gt;</code> instead.</p>
+<h2 id="endpoint-summary">Endpoint summary</h2>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Path</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GET</code></td>
+<td><code>/health</code></td>
+<td>Liveness: MongoDB reachability, people count (no auth)</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/status</code></td>
+<td>Onboarding: is a patient (<code>role=user</code>) registered?</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/meta</code></td>
+<td>Allowed enum values, active threshold, upload limits</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/reload</code></td>
+<td>Rebuild the recognition gallery from MongoDB</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/patient</code></td>
+<td>The patient (<code>role=user</code>), <code>404</code> if none</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/patient</code></td>
+<td>Register the patient (multipart); <code>409</code> if one exists</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/people</code></td>
+<td>List people (no embeddings)</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/people/{id}</code></td>
+<td>One person</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/people</code></td>
+<td>Enroll a person from photos (multipart)</td>
+</tr>
+<tr>
+<td><code>PATCH</code></td>
+<td><code>/api/people/{id}</code></td>
+<td>Change name, surname, birthday, relationship (JSON)</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/people/{id}/photos</code></td>
+<td>Add photos to an existing person</td>
+</tr>
+<tr>
+<td><code>DELETE</code></td>
+<td><code>/api/people/{id}/photos/{photo_id}</code></td>
+<td>Remove one embedding (<code>photo_ids</code> in the person)</td>
+</tr>
+<tr>
+<td><code>PUT</code></td>
+<td><code>/api/people/{id}/profile</code></td>
+<td>Replace the free-form profile (JSON)</td>
+</tr>
+<tr>
+<td><code>GET</code></td>
+<td><code>/api/people/{id}/profile</code></td>
+<td>Read the profile, <code>404</code> if none</td>
+</tr>
+<tr>
+<td><code>DELETE</code></td>
+<td><code>/api/people/{id}/profile</code></td>
+<td>Remove the profile (person and faces are kept)</td>
+</tr>
+<tr>
+<td><code>DELETE</code></td>
+<td><code>/api/people/{id}</code></td>
+<td>Delete a person, their embeddings and profile</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/api/identify</code></td>
+<td>Detect + identify faces in one image</td>
+</tr>
+<tr>
+<td><code>WS</code></td>
+<td><code>/ws</code></td>
+<td>Streaming identification, see <a href="../websocket/">WebSocket</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="reference">Reference</h2>
+<h3 id="get-health"><code>GET /health</code></h3>
+<p><div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ok"</span><span class="p">,</span><span class="w"> </span><span class="nt">"database"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w"> </span><span class="nt">"people"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="nt">"version"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2.0.0"</span><span class="w"> </span><span class="p">}</span>
+</code></pre></div>
+<code>status</code> is <code>"degraded"</code> when MongoDB does not answer.</p>
+<h3 id="get-apistatus"><code>GET /api/status</code></h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"has_patient"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w"> </span><span class="nt">"total_people"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="w"> </span><span class="p">}</span>
+</code></pre></div>
+<h3 id="get-apipeople"><code>GET /api/people</code></h3>
+<p><div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">[{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"6b26…"</span><span class="p">,</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Eileen"</span><span class="p">,</span><span class="w"> </span><span class="nt">"surname"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Collins"</span><span class="p">,</span><span class="w"> </span><span class="nt">"birthday"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1956-11-19"</span><span class="p">,</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">   </span><span class="nt">"relationship"</span><span class="p">:</span><span class="w"> </span><span class="s2">"amico"</span><span class="p">,</span><span class="w"> </span><span class="nt">"role"</span><span class="p">:</span><span class="w"> </span><span class="s2">"user"</span><span class="p">,</span><span class="w"> </span><span class="nt">"encodings"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="p">}]</span>
+</code></pre></div>
+<code>encodings</code> = number of stored face embeddings.</p>
+<h3 id="get-apipeopleid"><code>GET /api/people/{id}</code></h3>
+<p>Same shape plus <code>age</code>. <code>404</code> if the id is unknown or malformed.</p>
+<h3 id="post-apipeople-multipartform-data"><code>POST /api/people</code> — <code>multipart/form-data</code></h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Rules</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>name</code>, <code>surname</code></td>
+<td>2–50 characters</td>
+</tr>
+<tr>
+<td><code>birthday</code></td>
+<td>ISO date <code>YYYY-MM-DD</code>, not in the future, not before 1900</td>
+</tr>
+<tr>
+<td><code>relationship</code></td>
+<td>one of <code>RelationshipType</code> (see <a href="../../utils/constants/">Constants</a>)</td>
+</tr>
+<tr>
+<td><code>role</code></td>
+<td><code>user</code> (the patient, at most one) or <code>guest</code></td>
+</tr>
+<tr>
+<td><code>photos</code></td>
+<td>1 – <code>APP_MAX_PHOTOS</code> files, each ≤ <code>APP_MAX_UPLOAD_MB</code>; the largest face of each is embedded</td>
+</tr>
+</tbody>
+</table>
+<p><code>201</code> →
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"6b26…"</span><span class="p">,</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Eileen"</span><span class="p">,</span><span class="w"> </span><span class="nt">"surname"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Collins"</span><span class="p">,</span><span class="w"> </span><span class="nt">"birthday"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1956-11-19"</span><span class="p">,</span><span class="w"> </span><span class="nt">"age"</span><span class="p">:</span><span class="w"> </span><span class="mi">70</span><span class="p">,</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="nt">"relationship"</span><span class="p">:</span><span class="w"> </span><span class="s2">"amico"</span><span class="p">,</span><span class="w"> </span><span class="nt">"role"</span><span class="p">:</span><span class="w"> </span><span class="s2">"user"</span><span class="p">,</span><span class="w"> </span><span class="nt">"encodings"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="nt">"photos_without_face"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"c.jpg"</span><span class="p">]</span><span class="w"> </span><span class="p">}</span>
+</code></pre></div>
+Errors: <code>400</code> invalid enum/date/name or no face in any photo · <code>409</code> a patient already exists ·
+<code>413</code> photo too large.</p>
+<h3 id="post-apipatient-multipartform-data"><code>POST /api/patient</code> — <code>multipart/form-data</code></h3>
+<p>Same as <code>POST /api/people</code> with <code>role</code> fixed to <code>user</code>; fields <code>name</code>, <code>surname</code>, <code>birthday</code>, <code>photos</code>, and optional <code>relationship</code> (default <code>altro</code>). <code>409</code> if a patient already exists. <code>GET /api/patient</code> returns the registered patient or <code>404</code>.</p>
+<h3 id="patch-apipeopleid-json"><code>PATCH /api/people/{id}</code> — JSON</h3>
+<p>Any of <code>name</code>, <code>surname</code>, <code>birthday</code>, <code>relationship</code>, e.g. <code>{"surname": "Rossi", "relationship": "figlia"}</code>.
+Role and embeddings are not changed. <code>400</code> for invalid values or an empty body, <code>404</code> if unknown.</p>
+<h3 id="delete-apipeopleidphotosphoto_id"><code>DELETE /api/people/{id}/photos/{photo_id}</code></h3>
+<p>Removes one embedding; <code>photo_id</code> is one of the person's <code>photo_ids</code>. <code>404</code> if unknown, <code>409</code> for the last remaining one (delete the person instead).</p>
+<h3 id="put-apipeopleidprofile-json"><code>PUT /api/people/{id}/profile</code> — JSON</h3>
+<p>Free-form description of a person, meant to be read by other services by <code>id</code> (DDFR only stores it).
+All fields optional, at least one required; the whole profile is replaced on each call.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Rules</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>transcript</code></td>
+<td>≤ 10 000 characters</td>
+</tr>
+<tr>
+<td><code>summary</code></td>
+<td>≤ 1 000 characters</td>
+</tr>
+<tr>
+<td><code>facts</code></td>
+<td>≤ 50 strings of ≤ 200 characters</td>
+</tr>
+<tr>
+<td><code>language</code></td>
+<td>≤ 10 characters</td>
+</tr>
+</tbody>
+</table>
+<p><code>updated_at</code> is set by the server. <code>200</code> → the person (with <code>profile</code>). <code>404</code> unknown id, <code>400</code> empty or invalid body.
+<code>GET /api/people/{id}/profile</code> returns just the profile (<code>404</code> if the person or profile is missing); <code>DELETE</code> returns <code>204</code>.
+<code>GET /api/people/{id}</code> includes <code>profile</code>; <code>GET /api/people</code> only <code>has_profile</code>. The profile is not part of <code>/api/identify</code> or <code>/ws</code>: call <code>GET /api/people/{person_id}/profile</code> with the returned <code>person_id</code>.</p>
+<h3 id="get-apimeta-post-apireload"><code>GET /api/meta</code> · <code>POST /api/reload</code></h3>
+<p><code>meta</code> returns <code>{roles, relationships, tollerance, max_photos, max_upload_mb}</code>. <code>reload</code> rebuilds the in-memory gallery from MongoDB and returns <code>{"embeddings": n}</code>; use it after editing the database by hand.</p>
+<h3 id="post-apipeopleidphotos-multipartform-data"><code>POST /api/people/{id}/photos</code> — <code>multipart/form-data</code></h3>
+<p>Field <code>photos</code> (same limits). Returns the updated person. <code>404</code> if unknown.</p>
+<h3 id="delete-apipeopleid"><code>DELETE /api/people/{id}</code></h3>
+<p><code>204</code> on success, <code>404</code> if unknown. The recognition gallery is refreshed immediately.</p>
+<h3 id="post-apiidentify-multipartform-data"><code>POST /api/identify</code> — <code>multipart/form-data</code></h3>
+<p>Field <code>image</code>. Response (identical to each WebSocket message):</p>
+<p><div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ok"</span><span class="p">,</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">  </span><span class="nt">"faces"</span><span class="p">:</span><span class="w"> </span><span class="p">[{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"57_181"</span><span class="p">,</span><span class="w"> </span><span class="nt">"top"</span><span class="p">:</span><span class="w"> </span><span class="mi">57</span><span class="p">,</span><span class="w"> </span><span class="nt">"right"</span><span class="p">:</span><span class="w"> </span><span class="mi">270</span><span class="p">,</span><span class="w"> </span><span class="nt">"bottom"</span><span class="p">:</span><span class="w"> </span><span class="mi">178</span><span class="p">,</span><span class="w"> </span><span class="nt">"left"</span><span class="p">:</span><span class="w"> </span><span class="mi">181</span><span class="p">,</span>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">              </span><span class="nt">"score"</span><span class="p">:</span><span class="w"> </span><span class="mf">0.83</span><span class="p">,</span><span class="w"> </span><span class="nt">"person_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"6b26…"</span><span class="p">,</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Eileen"</span><span class="p">,</span><span class="w"> </span><span class="nt">"surname"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Collins"</span><span class="p">,</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">              </span><span class="nt">"age"</span><span class="p">:</span><span class="w"> </span><span class="mi">70</span><span class="p">,</span><span class="w"> </span><span class="nt">"relationship"</span><span class="p">:</span><span class="w"> </span><span class="s2">"amico"</span><span class="p">,</span><span class="w"> </span><span class="nt">"role"</span><span class="p">:</span><span class="w"> </span><span class="s2">"user"</span><span class="w"> </span><span class="p">}]</span><span class="w"> </span><span class="p">}</span>
+</code></pre></div>
+Unknown faces have <code>person_id/surname/relationship/role = null</code>, <code>name = "Unknown"</code>, <code>age = 0</code>.
+<code>400</code> if the bytes are not an image.</p>
+<h2 id="cors">CORS</h2>
+<p>Allowed origins come from <code>APP_CORS_ORIGINS</code> (default <code>*</code>).</p>
+<h2 id="code-reference">Code reference</h2>
 
 
-<div class="doc doc-object doc-attribute">
+<div class="doc doc-object doc-module">
 
 
 
-<h2 id="app.routers.route.router" class="doc doc-heading">
-            <span class="doc doc-object-name doc-attribute-name">app.routers.route.router</span>
+<h2 id="app.routers.route" class="doc doc-heading">
+            <span class="doc doc-object-name doc-module-name">app.routers.route</span>
 
-
-  <span class="doc doc-labels">
-      <small class="doc doc-label doc-label-module-attribute"><code>module-attribute</code></small>
-  </span>
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">router</span> <span class="o">=</span> <span class="n">APIRouter</span><span class="p">()</span>
-</code></pre></div>
 
     <div class="doc doc-contents first">
 
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+<h3 id="app.routers.route-classes">Classes</h3>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h4 id="app.routers.route.PersonUpdate" class="doc doc-heading">
+            <span class="doc doc-object-name doc-class-name">PersonUpdate</span>
+
+
+</h4>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><span title="pydantic.BaseModel">BaseModel</span></code></p>
+
+
+
+        <p>Fields that can be changed on an existing person (all optional).</p>
+
+
+
+
+
+
+
+
+              <details class="mkdocstrings-source">
+                <summary>Source code in <code>app/routers/route.py</code></summary>
+                <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#app.routers.route.PersonUpdate--source--__codelineno-0-208">208</a></span>
+<span class="normal"><a href="#app.routers.route.PersonUpdate--source--__codelineno-0-209">209</a></span>
+<span class="normal"><a href="#app.routers.route.PersonUpdate--source--__codelineno-0-210">210</a></span>
+<span class="normal"><a href="#app.routers.route.PersonUpdate--source--__codelineno-0-211">211</a></span>
+<span class="normal"><a href="#app.routers.route.PersonUpdate--source--__codelineno-0-212">212</a></span>
+<span class="normal"><a href="#app.routers.route.PersonUpdate--source--__codelineno-0-213">213</a></span>
+<span class="normal"><a href="#app.routers.route.PersonUpdate--source--__codelineno-0-214">214</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="app.routers.route.PersonUpdate--source--__codelineno-0-208" name="app.routers.route.PersonUpdate--source--__codelineno-0-208"></a><span class="k">class</span><span class="w"> </span><span class="nc">PersonUpdate</span><span class="p">(</span><span class="n">BaseModel</span><span class="p">):</span>
+<a id="app.routers.route.PersonUpdate--source--__codelineno-0-209" name="app.routers.route.PersonUpdate--source--__codelineno-0-209"></a><span class="w">    </span><span class="sd">"""Fields that can be changed on an existing person (all optional)."""</span>
+<a id="app.routers.route.PersonUpdate--source--__codelineno-0-210" name="app.routers.route.PersonUpdate--source--__codelineno-0-210"></a>
+<a id="app.routers.route.PersonUpdate--source--__codelineno-0-211" name="app.routers.route.PersonUpdate--source--__codelineno-0-211"></a>    <span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="n">Field</span><span class="p">(</span><span class="n">default</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">min_length</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">max_length</span><span class="o">=</span><span class="mi">50</span><span class="p">)</span>
+<a id="app.routers.route.PersonUpdate--source--__codelineno-0-212" name="app.routers.route.PersonUpdate--source--__codelineno-0-212"></a>    <span class="n">surname</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="n">Field</span><span class="p">(</span><span class="n">default</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">min_length</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">max_length</span><span class="o">=</span><span class="mi">50</span><span class="p">)</span>
+<a id="app.routers.route.PersonUpdate--source--__codelineno-0-213" name="app.routers.route.PersonUpdate--source--__codelineno-0-213"></a>    <span class="n">birthday</span><span class="p">:</span> <span class="n">datetime</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<a id="app.routers.route.PersonUpdate--source--__codelineno-0-214" name="app.routers.route.PersonUpdate--source--__codelineno-0-214"></a>    <span class="n">relationship</span><span class="p">:</span> <span class="n">RelationshipType</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre></div></td></tr></table></div>
+              </details>
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+</div>
+<h3 id="app.routers.route-functions">Functions:</h3>
+
+<div class="doc doc-object doc-function">
+
+
+<h4 id="app.routers.route.add_photos" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">add_photos</span>
+
+
+</h4>
+<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">add_photos</span><span class="p">(</span><span class="n">person_id</span><span class="p">,</span> <span class="n">photos</span><span class="o">=</span><span class="n">File</span><span class="p">(</span><span class="o">...</span><span class="p">))</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Add more face photos to an existing person (improves recognition).</p>
+
+
+            <details class="mkdocstrings-source">
+              <summary>Source code in <code>app/routers/route.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#app.routers.route.add_photos--source--__codelineno-0-267">267</a></span>
+<span class="normal"><a href="#app.routers.route.add_photos--source--__codelineno-0-268">268</a></span>
+<span class="normal"><a href="#app.routers.route.add_photos--source--__codelineno-0-269">269</a></span>
+<span class="normal"><a href="#app.routers.route.add_photos--source--__codelineno-0-270">270</a></span>
+<span class="normal"><a href="#app.routers.route.add_photos--source--__codelineno-0-271">271</a></span>
+<span class="normal"><a href="#app.routers.route.add_photos--source--__codelineno-0-272">272</a></span>
+<span class="normal"><a href="#app.routers.route.add_photos--source--__codelineno-0-273">273</a></span>
+<span class="normal"><a href="#app.routers.route.add_photos--source--__codelineno-0-274">274</a></span>
+<span class="normal"><a href="#app.routers.route.add_photos--source--__codelineno-0-275">275</a></span>
+<span class="normal"><a href="#app.routers.route.add_photos--source--__codelineno-0-276">276</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="app.routers.route.add_photos--source--__codelineno-0-267" name="app.routers.route.add_photos--source--__codelineno-0-267"></a><span class="nd">@router</span><span class="o">.</span><span class="n">post</span><span class="p">(</span><span class="s2">"/api/people/</span><span class="si">{person_id}</span><span class="s2">/photos"</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"people"</span><span class="p">])</span>
+<a id="app.routers.route.add_photos--source--__codelineno-0-268" name="app.routers.route.add_photos--source--__codelineno-0-268"></a><span class="k">def</span><span class="w"> </span><span class="nf">add_photos</span><span class="p">(</span><span class="n">person_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">photos</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="n">UploadFile</span><span class="p">]</span> <span class="o">=</span> <span class="n">File</span><span class="p">(</span><span class="o">...</span><span class="p">))</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+<a id="app.routers.route.add_photos--source--__codelineno-0-269" name="app.routers.route.add_photos--source--__codelineno-0-269"></a><span class="w">    </span><span class="sd">"""Add more face photos to an existing person (improves recognition)."""</span>
+<a id="app.routers.route.add_photos--source--__codelineno-0-270" name="app.routers.route.add_photos--source--__codelineno-0-270"></a>    <span class="n">db</span> <span class="o">=</span> <span class="n">container</span><span class="o">.</span><span class="n">get_database</span><span class="p">()</span>
+<a id="app.routers.route.add_photos--source--__codelineno-0-271" name="app.routers.route.add_photos--source--__codelineno-0-271"></a>    <span class="k">if</span> <span class="n">db</span><span class="o">.</span><span class="n">get_person</span><span class="p">(</span><span class="n">person_id</span><span class="p">)</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+<a id="app.routers.route.add_photos--source--__codelineno-0-272" name="app.routers.route.add_photos--source--__codelineno-0-272"></a>        <span class="k">raise</span> <span class="n">HTTPException</span><span class="p">(</span><span class="n">status_code</span><span class="o">=</span><span class="mi">404</span><span class="p">,</span> <span class="n">detail</span><span class="o">=</span><span class="s2">"Persona non trovata"</span><span class="p">)</span>
+<a id="app.routers.route.add_photos--source--__codelineno-0-273" name="app.routers.route.add_photos--source--__codelineno-0-273"></a>    <span class="n">encodings</span><span class="p">,</span> <span class="n">rejected</span> <span class="o">=</span> <span class="n">_extract_encodings</span><span class="p">(</span><span class="n">photos</span><span class="p">)</span>
+<a id="app.routers.route.add_photos--source--__codelineno-0-274" name="app.routers.route.add_photos--source--__codelineno-0-274"></a>    <span class="n">person</span> <span class="o">=</span> <span class="n">db</span><span class="o">.</span><span class="n">add_encodings</span><span class="p">(</span><span class="n">person_id</span><span class="p">,</span> <span class="n">encodings</span><span class="p">)</span>
+<a id="app.routers.route.add_photos--source--__codelineno-0-275" name="app.routers.route.add_photos--source--__codelineno-0-275"></a>    <span class="n">container</span><span class="o">.</span><span class="n">reload_engine</span><span class="p">()</span>
+<a id="app.routers.route.add_photos--source--__codelineno-0-276" name="app.routers.route.add_photos--source--__codelineno-0-276"></a>    <span class="k">return</span> <span class="p">{</span><span class="o">**</span><span class="n">_person_summary</span><span class="p">(</span><span class="n">person</span><span class="p">),</span> <span class="s2">"photos_without_face"</span><span class="p">:</span> <span class="n">rejected</span><span class="p">}</span>
+</code></pre></div></td></tr></table></div>
+            </details>
     </div>
 
 </div>
@@ -1432,67 +2399,727 @@
 <div class="doc doc-object doc-function">
 
 
-<h2 id="app.routers.route.home" class="doc doc-heading">
-            <span class="doc doc-object-name doc-function-name">app.routers.route.home</span>
+<h4 id="app.routers.route.create_patient" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">create_patient</span>
 
 
-  <span class="doc doc-labels">
-      <small class="doc doc-label doc-label-async"><code>async</code></small>
-  </span>
-
-</h2>
-<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">home</span><span class="p">()</span>
+</h4>
+<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">create_patient</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="n">Form</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">min_length</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">max_length</span><span class="o">=</span><span class="mi">50</span><span class="p">),</span> <span class="n">surname</span><span class="o">=</span><span class="n">Form</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">min_length</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">max_length</span><span class="o">=</span><span class="mi">50</span><span class="p">),</span> <span class="n">birthday</span><span class="o">=</span><span class="n">Form</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">description</span><span class="o">=</span><span class="s1">'ISO date, YYYY-MM-DD'</span><span class="p">),</span> <span class="n">photos</span><span class="o">=</span><span class="n">File</span><span class="p">(</span><span class="o">...</span><span class="p">),</span> <span class="n">relationship</span><span class="o">=</span><span class="n">Form</span><span class="p">(</span><span class="n">RelationshipType</span><span class="o">.</span><span class="n">ALTRO</span><span class="o">.</span><span class="n">value</span><span class="p">))</span>
 </code></pre></div>
 
-    <div class="doc doc-contents first">
+    <div class="doc doc-contents ">
 
-        <p>Return home endpoint greeting message.</p>
-
-
-    <p><span class="doc-section-title">Returns:</span></p>
-    <table>
-      <thead>
-        <tr>
-<th>Name</th>          <th>Type</th>
-          <th>Description</th>
-        </tr>
-      </thead>
-      <tbody>
-          <tr class="doc-section-item">
-<td><code>dict</code></td>            <td>
-                  <code><span title="dict">dict</span></code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>A dictionary containing a greeting message.</p>
-              </div>
-            </td>
-          </tr>
-      </tbody>
-    </table>
+        <p>Register the patient (role fixed to <code>user</code>). 409 if one already exists.</p>
 
 
             <details class="mkdocstrings-source">
-              <summary>Source code in <code>backend/app/routers/route.py</code></summary>
-              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-44">44</a></span>
-<span class="normal"><a href="#__codelineno-0-45">45</a></span>
-<span class="normal"><a href="#__codelineno-0-46">46</a></span>
-<span class="normal"><a href="#__codelineno-0-47">47</a></span>
-<span class="normal"><a href="#__codelineno-0-48">48</a></span>
-<span class="normal"><a href="#__codelineno-0-49">49</a></span>
-<span class="normal"><a href="#__codelineno-0-50">50</a></span>
-<span class="normal"><a href="#__codelineno-0-51">51</a></span>
-<span class="normal"><a href="#__codelineno-0-52">52</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-44" name="__codelineno-0-44"></a><span class="nd">@router</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;/&quot;</span><span class="p">)</span>
-<a id="__codelineno-0-45" name="__codelineno-0-45"></a><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">home</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
-<a id="__codelineno-0-46" name="__codelineno-0-46"></a><span class="w">    </span><span class="sd">&quot;&quot;&quot;Return home endpoint greeting message.</span>
-<a id="__codelineno-0-47" name="__codelineno-0-47"></a>
-<a id="__codelineno-0-48" name="__codelineno-0-48"></a><span class="sd">    Returns:</span>
-<a id="__codelineno-0-49" name="__codelineno-0-49"></a><span class="sd">        dict: A dictionary containing a greeting message.</span>
-<a id="__codelineno-0-50" name="__codelineno-0-50"></a>
-<a id="__codelineno-0-51" name="__codelineno-0-51"></a><span class="sd">    &quot;&quot;&quot;</span>
-<a id="__codelineno-0-52" name="__codelineno-0-52"></a>    <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;message&quot;</span><span class="p">:</span> <span class="s2">&quot;Hello World&quot;</span><span class="p">}</span>
+              <summary>Source code in <code>app/routers/route.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#app.routers.route.create_patient--source--__codelineno-0-196">196</a></span>
+<span class="normal"><a href="#app.routers.route.create_patient--source--__codelineno-0-197">197</a></span>
+<span class="normal"><a href="#app.routers.route.create_patient--source--__codelineno-0-198">198</a></span>
+<span class="normal"><a href="#app.routers.route.create_patient--source--__codelineno-0-199">199</a></span>
+<span class="normal"><a href="#app.routers.route.create_patient--source--__codelineno-0-200">200</a></span>
+<span class="normal"><a href="#app.routers.route.create_patient--source--__codelineno-0-201">201</a></span>
+<span class="normal"><a href="#app.routers.route.create_patient--source--__codelineno-0-202">202</a></span>
+<span class="normal"><a href="#app.routers.route.create_patient--source--__codelineno-0-203">203</a></span>
+<span class="normal"><a href="#app.routers.route.create_patient--source--__codelineno-0-204">204</a></span>
+<span class="normal"><a href="#app.routers.route.create_patient--source--__codelineno-0-205">205</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="app.routers.route.create_patient--source--__codelineno-0-196" name="app.routers.route.create_patient--source--__codelineno-0-196"></a><span class="nd">@router</span><span class="o">.</span><span class="n">post</span><span class="p">(</span><span class="s2">"/api/patient"</span><span class="p">,</span> <span class="n">status_code</span><span class="o">=</span><span class="mi">201</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"patient"</span><span class="p">])</span>
+<a id="app.routers.route.create_patient--source--__codelineno-0-197" name="app.routers.route.create_patient--source--__codelineno-0-197"></a><span class="k">def</span><span class="w"> </span><span class="nf">create_patient</span><span class="p">(</span>
+<a id="app.routers.route.create_patient--source--__codelineno-0-198" name="app.routers.route.create_patient--source--__codelineno-0-198"></a>    <span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">Form</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">min_length</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">max_length</span><span class="o">=</span><span class="mi">50</span><span class="p">),</span>
+<a id="app.routers.route.create_patient--source--__codelineno-0-199" name="app.routers.route.create_patient--source--__codelineno-0-199"></a>    <span class="n">surname</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">Form</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">min_length</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">max_length</span><span class="o">=</span><span class="mi">50</span><span class="p">),</span>
+<a id="app.routers.route.create_patient--source--__codelineno-0-200" name="app.routers.route.create_patient--source--__codelineno-0-200"></a>    <span class="n">birthday</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">Form</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">description</span><span class="o">=</span><span class="s2">"ISO date, YYYY-MM-DD"</span><span class="p">),</span>
+<a id="app.routers.route.create_patient--source--__codelineno-0-201" name="app.routers.route.create_patient--source--__codelineno-0-201"></a>    <span class="n">photos</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="n">UploadFile</span><span class="p">]</span> <span class="o">=</span> <span class="n">File</span><span class="p">(</span><span class="o">...</span><span class="p">),</span>
+<a id="app.routers.route.create_patient--source--__codelineno-0-202" name="app.routers.route.create_patient--source--__codelineno-0-202"></a>    <span class="n">relationship</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">Form</span><span class="p">(</span><span class="n">RelationshipType</span><span class="o">.</span><span class="n">ALTRO</span><span class="o">.</span><span class="n">value</span><span class="p">),</span>
+<a id="app.routers.route.create_patient--source--__codelineno-0-203" name="app.routers.route.create_patient--source--__codelineno-0-203"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+<a id="app.routers.route.create_patient--source--__codelineno-0-204" name="app.routers.route.create_patient--source--__codelineno-0-204"></a><span class="w">    </span><span class="sd">"""Register the patient (role fixed to ``user``). 409 if one already exists."""</span>
+<a id="app.routers.route.create_patient--source--__codelineno-0-205" name="app.routers.route.create_patient--source--__codelineno-0-205"></a>    <span class="k">return</span> <span class="n">_enroll</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">surname</span><span class="p">,</span> <span class="n">birthday</span><span class="p">,</span> <span class="n">relationship</span><span class="p">,</span> <span class="n">RoleType</span><span class="o">.</span><span class="n">USER</span><span class="o">.</span><span class="n">value</span><span class="p">,</span> <span class="n">photos</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
             </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h4 id="app.routers.route.create_person" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">create_person</span>
+
+
+</h4>
+<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">create_person</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="n">Form</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">min_length</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">max_length</span><span class="o">=</span><span class="mi">50</span><span class="p">),</span> <span class="n">surname</span><span class="o">=</span><span class="n">Form</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">min_length</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">max_length</span><span class="o">=</span><span class="mi">50</span><span class="p">),</span> <span class="n">birthday</span><span class="o">=</span><span class="n">Form</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">description</span><span class="o">=</span><span class="s1">'ISO date, YYYY-MM-DD'</span><span class="p">),</span> <span class="n">relationship</span><span class="o">=</span><span class="n">Form</span><span class="p">(</span><span class="o">...</span><span class="p">),</span> <span class="n">role</span><span class="o">=</span><span class="n">Form</span><span class="p">(</span><span class="o">...</span><span class="p">),</span> <span class="n">photos</span><span class="o">=</span><span class="n">File</span><span class="p">(</span><span class="o">...</span><span class="p">))</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Enroll a person from one or more face photos.</p>
+<p>The largest face of each photo is embedded and stored in MongoDB, and the
+recognition gallery is refreshed. Responds 409 if <code>role=user</code> is requested
+and a patient already exists.</p>
+
+
+            <details class="mkdocstrings-source">
+              <summary>Source code in <code>app/routers/route.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#app.routers.route.create_person--source--__codelineno-0-168">168</a></span>
+<span class="normal"><a href="#app.routers.route.create_person--source--__codelineno-0-169">169</a></span>
+<span class="normal"><a href="#app.routers.route.create_person--source--__codelineno-0-170">170</a></span>
+<span class="normal"><a href="#app.routers.route.create_person--source--__codelineno-0-171">171</a></span>
+<span class="normal"><a href="#app.routers.route.create_person--source--__codelineno-0-172">172</a></span>
+<span class="normal"><a href="#app.routers.route.create_person--source--__codelineno-0-173">173</a></span>
+<span class="normal"><a href="#app.routers.route.create_person--source--__codelineno-0-174">174</a></span>
+<span class="normal"><a href="#app.routers.route.create_person--source--__codelineno-0-175">175</a></span>
+<span class="normal"><a href="#app.routers.route.create_person--source--__codelineno-0-176">176</a></span>
+<span class="normal"><a href="#app.routers.route.create_person--source--__codelineno-0-177">177</a></span>
+<span class="normal"><a href="#app.routers.route.create_person--source--__codelineno-0-178">178</a></span>
+<span class="normal"><a href="#app.routers.route.create_person--source--__codelineno-0-179">179</a></span>
+<span class="normal"><a href="#app.routers.route.create_person--source--__codelineno-0-180">180</a></span>
+<span class="normal"><a href="#app.routers.route.create_person--source--__codelineno-0-181">181</a></span>
+<span class="normal"><a href="#app.routers.route.create_person--source--__codelineno-0-182">182</a></span>
+<span class="normal"><a href="#app.routers.route.create_person--source--__codelineno-0-183">183</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="app.routers.route.create_person--source--__codelineno-0-168" name="app.routers.route.create_person--source--__codelineno-0-168"></a><span class="nd">@router</span><span class="o">.</span><span class="n">post</span><span class="p">(</span><span class="s2">"/api/people"</span><span class="p">,</span> <span class="n">status_code</span><span class="o">=</span><span class="mi">201</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"people"</span><span class="p">])</span>
+<a id="app.routers.route.create_person--source--__codelineno-0-169" name="app.routers.route.create_person--source--__codelineno-0-169"></a><span class="k">def</span><span class="w"> </span><span class="nf">create_person</span><span class="p">(</span>
+<a id="app.routers.route.create_person--source--__codelineno-0-170" name="app.routers.route.create_person--source--__codelineno-0-170"></a>    <span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">Form</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">min_length</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">max_length</span><span class="o">=</span><span class="mi">50</span><span class="p">),</span>
+<a id="app.routers.route.create_person--source--__codelineno-0-171" name="app.routers.route.create_person--source--__codelineno-0-171"></a>    <span class="n">surname</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">Form</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">min_length</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">max_length</span><span class="o">=</span><span class="mi">50</span><span class="p">),</span>
+<a id="app.routers.route.create_person--source--__codelineno-0-172" name="app.routers.route.create_person--source--__codelineno-0-172"></a>    <span class="n">birthday</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">Form</span><span class="p">(</span><span class="o">...</span><span class="p">,</span> <span class="n">description</span><span class="o">=</span><span class="s2">"ISO date, YYYY-MM-DD"</span><span class="p">),</span>
+<a id="app.routers.route.create_person--source--__codelineno-0-173" name="app.routers.route.create_person--source--__codelineno-0-173"></a>    <span class="n">relationship</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">Form</span><span class="p">(</span><span class="o">...</span><span class="p">),</span>
+<a id="app.routers.route.create_person--source--__codelineno-0-174" name="app.routers.route.create_person--source--__codelineno-0-174"></a>    <span class="n">role</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">Form</span><span class="p">(</span><span class="o">...</span><span class="p">),</span>
+<a id="app.routers.route.create_person--source--__codelineno-0-175" name="app.routers.route.create_person--source--__codelineno-0-175"></a>    <span class="n">photos</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="n">UploadFile</span><span class="p">]</span> <span class="o">=</span> <span class="n">File</span><span class="p">(</span><span class="o">...</span><span class="p">),</span>
+<a id="app.routers.route.create_person--source--__codelineno-0-176" name="app.routers.route.create_person--source--__codelineno-0-176"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+<a id="app.routers.route.create_person--source--__codelineno-0-177" name="app.routers.route.create_person--source--__codelineno-0-177"></a><span class="w">    </span><span class="sd">"""Enroll a person from one or more face photos.</span>
+<a id="app.routers.route.create_person--source--__codelineno-0-178" name="app.routers.route.create_person--source--__codelineno-0-178"></a>
+<a id="app.routers.route.create_person--source--__codelineno-0-179" name="app.routers.route.create_person--source--__codelineno-0-179"></a><span class="sd">    The largest face of each photo is embedded and stored in MongoDB, and the</span>
+<a id="app.routers.route.create_person--source--__codelineno-0-180" name="app.routers.route.create_person--source--__codelineno-0-180"></a><span class="sd">    recognition gallery is refreshed. Responds 409 if ``role=user`` is requested</span>
+<a id="app.routers.route.create_person--source--__codelineno-0-181" name="app.routers.route.create_person--source--__codelineno-0-181"></a><span class="sd">    and a patient already exists.</span>
+<a id="app.routers.route.create_person--source--__codelineno-0-182" name="app.routers.route.create_person--source--__codelineno-0-182"></a><span class="sd">    """</span>
+<a id="app.routers.route.create_person--source--__codelineno-0-183" name="app.routers.route.create_person--source--__codelineno-0-183"></a>    <span class="k">return</span> <span class="n">_enroll</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">surname</span><span class="p">,</span> <span class="n">birthday</span><span class="p">,</span> <span class="n">relationship</span><span class="p">,</span> <span class="n">role</span><span class="p">,</span> <span class="n">photos</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h4 id="app.routers.route.delete_person" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">delete_person</span>
+
+
+</h4>
+<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">delete_person</span><span class="p">(</span><span class="n">person_id</span><span class="p">)</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Delete a person and their embeddings.</p>
+
+
+            <details class="mkdocstrings-source">
+              <summary>Source code in <code>app/routers/route.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#app.routers.route.delete_person--source--__codelineno-0-279">279</a></span>
+<span class="normal"><a href="#app.routers.route.delete_person--source--__codelineno-0-280">280</a></span>
+<span class="normal"><a href="#app.routers.route.delete_person--source--__codelineno-0-281">281</a></span>
+<span class="normal"><a href="#app.routers.route.delete_person--source--__codelineno-0-282">282</a></span>
+<span class="normal"><a href="#app.routers.route.delete_person--source--__codelineno-0-283">283</a></span>
+<span class="normal"><a href="#app.routers.route.delete_person--source--__codelineno-0-284">284</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="app.routers.route.delete_person--source--__codelineno-0-279" name="app.routers.route.delete_person--source--__codelineno-0-279"></a><span class="nd">@router</span><span class="o">.</span><span class="n">delete</span><span class="p">(</span><span class="s2">"/api/people/</span><span class="si">{person_id}</span><span class="s2">"</span><span class="p">,</span> <span class="n">status_code</span><span class="o">=</span><span class="mi">204</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"people"</span><span class="p">])</span>
+<a id="app.routers.route.delete_person--source--__codelineno-0-280" name="app.routers.route.delete_person--source--__codelineno-0-280"></a><span class="k">def</span><span class="w"> </span><span class="nf">delete_person</span><span class="p">(</span><span class="n">person_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<a id="app.routers.route.delete_person--source--__codelineno-0-281" name="app.routers.route.delete_person--source--__codelineno-0-281"></a><span class="w">    </span><span class="sd">"""Delete a person and their embeddings."""</span>
+<a id="app.routers.route.delete_person--source--__codelineno-0-282" name="app.routers.route.delete_person--source--__codelineno-0-282"></a>    <span class="k">if</span> <span class="ow">not</span> <span class="n">container</span><span class="o">.</span><span class="n">get_database</span><span class="p">()</span><span class="o">.</span><span class="n">remove_person</span><span class="p">(</span><span class="n">person_id</span><span class="p">):</span>
+<a id="app.routers.route.delete_person--source--__codelineno-0-283" name="app.routers.route.delete_person--source--__codelineno-0-283"></a>        <span class="k">raise</span> <span class="n">HTTPException</span><span class="p">(</span><span class="n">status_code</span><span class="o">=</span><span class="mi">404</span><span class="p">,</span> <span class="n">detail</span><span class="o">=</span><span class="s2">"Persona non trovata"</span><span class="p">)</span>
+<a id="app.routers.route.delete_person--source--__codelineno-0-284" name="app.routers.route.delete_person--source--__codelineno-0-284"></a>    <span class="n">container</span><span class="o">.</span><span class="n">reload_engine</span><span class="p">()</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h4 id="app.routers.route.delete_photo" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">delete_photo</span>
+
+
+</h4>
+<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">delete_photo</span><span class="p">(</span><span class="n">person_id</span><span class="p">,</span> <span class="n">photo_id</span><span class="p">)</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Remove one stored embedding (<code>photo_id</code> from <code>photo_ids</code>). The last one cannot be removed.</p>
+
+
+            <details class="mkdocstrings-source">
+              <summary>Source code in <code>app/routers/route.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#app.routers.route.delete_photo--source--__codelineno-0-296">296</a></span>
+<span class="normal"><a href="#app.routers.route.delete_photo--source--__codelineno-0-297">297</a></span>
+<span class="normal"><a href="#app.routers.route.delete_photo--source--__codelineno-0-298">298</a></span>
+<span class="normal"><a href="#app.routers.route.delete_photo--source--__codelineno-0-299">299</a></span>
+<span class="normal"><a href="#app.routers.route.delete_photo--source--__codelineno-0-300">300</a></span>
+<span class="normal"><a href="#app.routers.route.delete_photo--source--__codelineno-0-301">301</a></span>
+<span class="normal"><a href="#app.routers.route.delete_photo--source--__codelineno-0-302">302</a></span>
+<span class="normal"><a href="#app.routers.route.delete_photo--source--__codelineno-0-303">303</a></span>
+<span class="normal"><a href="#app.routers.route.delete_photo--source--__codelineno-0-304">304</a></span>
+<span class="normal"><a href="#app.routers.route.delete_photo--source--__codelineno-0-305">305</a></span>
+<span class="normal"><a href="#app.routers.route.delete_photo--source--__codelineno-0-306">306</a></span>
+<span class="normal"><a href="#app.routers.route.delete_photo--source--__codelineno-0-307">307</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="app.routers.route.delete_photo--source--__codelineno-0-296" name="app.routers.route.delete_photo--source--__codelineno-0-296"></a><span class="nd">@router</span><span class="o">.</span><span class="n">delete</span><span class="p">(</span><span class="s2">"/api/people/</span><span class="si">{person_id}</span><span class="s2">/photos/</span><span class="si">{photo_id}</span><span class="s2">"</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"people"</span><span class="p">])</span>
+<a id="app.routers.route.delete_photo--source--__codelineno-0-297" name="app.routers.route.delete_photo--source--__codelineno-0-297"></a><span class="k">def</span><span class="w"> </span><span class="nf">delete_photo</span><span class="p">(</span><span class="n">person_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">photo_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+<a id="app.routers.route.delete_photo--source--__codelineno-0-298" name="app.routers.route.delete_photo--source--__codelineno-0-298"></a><span class="w">    </span><span class="sd">"""Remove one stored embedding (``photo_id`` from ``photo_ids``). The last one cannot be removed."""</span>
+<a id="app.routers.route.delete_photo--source--__codelineno-0-299" name="app.routers.route.delete_photo--source--__codelineno-0-299"></a>    <span class="n">db</span> <span class="o">=</span> <span class="n">container</span><span class="o">.</span><span class="n">get_database</span><span class="p">()</span>
+<a id="app.routers.route.delete_photo--source--__codelineno-0-300" name="app.routers.route.delete_photo--source--__codelineno-0-300"></a>    <span class="n">person</span> <span class="o">=</span> <span class="n">db</span><span class="o">.</span><span class="n">get_person</span><span class="p">(</span><span class="n">person_id</span><span class="p">)</span>
+<a id="app.routers.route.delete_photo--source--__codelineno-0-301" name="app.routers.route.delete_photo--source--__codelineno-0-301"></a>    <span class="k">if</span> <span class="n">person</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">photo_id</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">(</span><span class="n">person</span><span class="o">.</span><span class="n">encoding</span> <span class="ow">or</span> <span class="p">{}):</span>
+<a id="app.routers.route.delete_photo--source--__codelineno-0-302" name="app.routers.route.delete_photo--source--__codelineno-0-302"></a>        <span class="k">raise</span> <span class="n">HTTPException</span><span class="p">(</span><span class="n">status_code</span><span class="o">=</span><span class="mi">404</span><span class="p">,</span> <span class="n">detail</span><span class="o">=</span><span class="s2">"Persona o foto non trovata"</span><span class="p">)</span>
+<a id="app.routers.route.delete_photo--source--__codelineno-0-303" name="app.routers.route.delete_photo--source--__codelineno-0-303"></a>    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">person</span><span class="o">.</span><span class="n">encoding</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
+<a id="app.routers.route.delete_photo--source--__codelineno-0-304" name="app.routers.route.delete_photo--source--__codelineno-0-304"></a>        <span class="k">raise</span> <span class="n">HTTPException</span><span class="p">(</span><span class="n">status_code</span><span class="o">=</span><span class="mi">409</span><span class="p">,</span> <span class="n">detail</span><span class="o">=</span><span class="s2">"Ultima foto: elimina la persona"</span><span class="p">)</span>
+<a id="app.routers.route.delete_photo--source--__codelineno-0-305" name="app.routers.route.delete_photo--source--__codelineno-0-305"></a>    <span class="n">updated</span> <span class="o">=</span> <span class="n">db</span><span class="o">.</span><span class="n">remove_encoding</span><span class="p">(</span><span class="n">person_id</span><span class="p">,</span> <span class="n">photo_id</span><span class="p">)</span>
+<a id="app.routers.route.delete_photo--source--__codelineno-0-306" name="app.routers.route.delete_photo--source--__codelineno-0-306"></a>    <span class="n">container</span><span class="o">.</span><span class="n">reload_engine</span><span class="p">()</span>
+<a id="app.routers.route.delete_photo--source--__codelineno-0-307" name="app.routers.route.delete_photo--source--__codelineno-0-307"></a>    <span class="k">return</span> <span class="n">_person_summary</span><span class="p">(</span><span class="n">updated</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h4 id="app.routers.route.delete_profile" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">delete_profile</span>
+
+
+</h4>
+<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">delete_profile</span><span class="p">(</span><span class="n">person_id</span><span class="p">)</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Remove the profile of a person (the person and their faces are kept).</p>
+
+
+            <details class="mkdocstrings-source">
+              <summary>Source code in <code>app/routers/route.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#app.routers.route.delete_profile--source--__codelineno-0-258">258</a></span>
+<span class="normal"><a href="#app.routers.route.delete_profile--source--__codelineno-0-259">259</a></span>
+<span class="normal"><a href="#app.routers.route.delete_profile--source--__codelineno-0-260">260</a></span>
+<span class="normal"><a href="#app.routers.route.delete_profile--source--__codelineno-0-261">261</a></span>
+<span class="normal"><a href="#app.routers.route.delete_profile--source--__codelineno-0-262">262</a></span>
+<span class="normal"><a href="#app.routers.route.delete_profile--source--__codelineno-0-263">263</a></span>
+<span class="normal"><a href="#app.routers.route.delete_profile--source--__codelineno-0-264">264</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="app.routers.route.delete_profile--source--__codelineno-0-258" name="app.routers.route.delete_profile--source--__codelineno-0-258"></a><span class="nd">@router</span><span class="o">.</span><span class="n">delete</span><span class="p">(</span><span class="s2">"/api/people/</span><span class="si">{person_id}</span><span class="s2">/profile"</span><span class="p">,</span> <span class="n">status_code</span><span class="o">=</span><span class="mi">204</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"profile"</span><span class="p">])</span>
+<a id="app.routers.route.delete_profile--source--__codelineno-0-259" name="app.routers.route.delete_profile--source--__codelineno-0-259"></a><span class="k">def</span><span class="w"> </span><span class="nf">delete_profile</span><span class="p">(</span><span class="n">person_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<a id="app.routers.route.delete_profile--source--__codelineno-0-260" name="app.routers.route.delete_profile--source--__codelineno-0-260"></a><span class="w">    </span><span class="sd">"""Remove the profile of a person (the person and their faces are kept)."""</span>
+<a id="app.routers.route.delete_profile--source--__codelineno-0-261" name="app.routers.route.delete_profile--source--__codelineno-0-261"></a>    <span class="n">person</span> <span class="o">=</span> <span class="n">container</span><span class="o">.</span><span class="n">get_database</span><span class="p">()</span><span class="o">.</span><span class="n">get_person</span><span class="p">(</span><span class="n">person_id</span><span class="p">)</span>
+<a id="app.routers.route.delete_profile--source--__codelineno-0-262" name="app.routers.route.delete_profile--source--__codelineno-0-262"></a>    <span class="k">if</span> <span class="n">person</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">person</span><span class="o">.</span><span class="n">profile</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+<a id="app.routers.route.delete_profile--source--__codelineno-0-263" name="app.routers.route.delete_profile--source--__codelineno-0-263"></a>        <span class="k">raise</span> <span class="n">HTTPException</span><span class="p">(</span><span class="n">status_code</span><span class="o">=</span><span class="mi">404</span><span class="p">,</span> <span class="n">detail</span><span class="o">=</span><span class="s2">"Profilo non trovato"</span><span class="p">)</span>
+<a id="app.routers.route.delete_profile--source--__codelineno-0-264" name="app.routers.route.delete_profile--source--__codelineno-0-264"></a>    <span class="n">container</span><span class="o">.</span><span class="n">get_database</span><span class="p">()</span><span class="o">.</span><span class="n">clear_profile</span><span class="p">(</span><span class="n">person_id</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h4 id="app.routers.route.get_patient" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">get_patient</span>
+
+
+</h4>
+<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">get_patient</span><span class="p">()</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Return the patient (role=user); 404 if none is registered yet.</p>
+
+
+            <details class="mkdocstrings-source">
+              <summary>Source code in <code>app/routers/route.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#app.routers.route.get_patient--source--__codelineno-0-186">186</a></span>
+<span class="normal"><a href="#app.routers.route.get_patient--source--__codelineno-0-187">187</a></span>
+<span class="normal"><a href="#app.routers.route.get_patient--source--__codelineno-0-188">188</a></span>
+<span class="normal"><a href="#app.routers.route.get_patient--source--__codelineno-0-189">189</a></span>
+<span class="normal"><a href="#app.routers.route.get_patient--source--__codelineno-0-190">190</a></span>
+<span class="normal"><a href="#app.routers.route.get_patient--source--__codelineno-0-191">191</a></span>
+<span class="normal"><a href="#app.routers.route.get_patient--source--__codelineno-0-192">192</a></span>
+<span class="normal"><a href="#app.routers.route.get_patient--source--__codelineno-0-193">193</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="app.routers.route.get_patient--source--__codelineno-0-186" name="app.routers.route.get_patient--source--__codelineno-0-186"></a><span class="nd">@router</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"/api/patient"</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"patient"</span><span class="p">])</span>
+<a id="app.routers.route.get_patient--source--__codelineno-0-187" name="app.routers.route.get_patient--source--__codelineno-0-187"></a><span class="k">def</span><span class="w"> </span><span class="nf">get_patient</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+<a id="app.routers.route.get_patient--source--__codelineno-0-188" name="app.routers.route.get_patient--source--__codelineno-0-188"></a><span class="w">    </span><span class="sd">"""Return the patient (role=user); 404 if none is registered yet."""</span>
+<a id="app.routers.route.get_patient--source--__codelineno-0-189" name="app.routers.route.get_patient--source--__codelineno-0-189"></a>    <span class="n">db</span> <span class="o">=</span> <span class="n">container</span><span class="o">.</span><span class="n">get_database</span><span class="p">()</span>
+<a id="app.routers.route.get_patient--source--__codelineno-0-190" name="app.routers.route.get_patient--source--__codelineno-0-190"></a>    <span class="n">patient</span> <span class="o">=</span> <span class="n">db</span><span class="o">.</span><span class="n">get_patient</span><span class="p">()</span>
+<a id="app.routers.route.get_patient--source--__codelineno-0-191" name="app.routers.route.get_patient--source--__codelineno-0-191"></a>    <span class="k">if</span> <span class="n">patient</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+<a id="app.routers.route.get_patient--source--__codelineno-0-192" name="app.routers.route.get_patient--source--__codelineno-0-192"></a>        <span class="k">raise</span> <span class="n">HTTPException</span><span class="p">(</span><span class="n">status_code</span><span class="o">=</span><span class="mi">404</span><span class="p">,</span> <span class="n">detail</span><span class="o">=</span><span class="s2">"Nessun paziente registrato"</span><span class="p">)</span>
+<a id="app.routers.route.get_patient--source--__codelineno-0-193" name="app.routers.route.get_patient--source--__codelineno-0-193"></a>    <span class="k">return</span> <span class="n">_person_summary</span><span class="p">(</span><span class="n">db</span><span class="o">.</span><span class="n">get_person</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">patient</span><span class="o">.</span><span class="n">id</span><span class="p">)))</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h4 id="app.routers.route.get_person" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">get_person</span>
+
+
+</h4>
+<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">get_person</span><span class="p">(</span><span class="n">person_id</span><span class="p">)</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Return one person (404 if unknown or the id is malformed).</p>
+
+
+            <details class="mkdocstrings-source">
+              <summary>Source code in <code>app/routers/route.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#app.routers.route.get_person--source--__codelineno-0-119">119</a></span>
+<span class="normal"><a href="#app.routers.route.get_person--source--__codelineno-0-120">120</a></span>
+<span class="normal"><a href="#app.routers.route.get_person--source--__codelineno-0-121">121</a></span>
+<span class="normal"><a href="#app.routers.route.get_person--source--__codelineno-0-122">122</a></span>
+<span class="normal"><a href="#app.routers.route.get_person--source--__codelineno-0-123">123</a></span>
+<span class="normal"><a href="#app.routers.route.get_person--source--__codelineno-0-124">124</a></span>
+<span class="normal"><a href="#app.routers.route.get_person--source--__codelineno-0-125">125</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="app.routers.route.get_person--source--__codelineno-0-119" name="app.routers.route.get_person--source--__codelineno-0-119"></a><span class="nd">@router</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"/api/people/</span><span class="si">{person_id}</span><span class="s2">"</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"people"</span><span class="p">])</span>
+<a id="app.routers.route.get_person--source--__codelineno-0-120" name="app.routers.route.get_person--source--__codelineno-0-120"></a><span class="k">def</span><span class="w"> </span><span class="nf">get_person</span><span class="p">(</span><span class="n">person_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+<a id="app.routers.route.get_person--source--__codelineno-0-121" name="app.routers.route.get_person--source--__codelineno-0-121"></a><span class="w">    </span><span class="sd">"""Return one person (404 if unknown or the id is malformed)."""</span>
+<a id="app.routers.route.get_person--source--__codelineno-0-122" name="app.routers.route.get_person--source--__codelineno-0-122"></a>    <span class="n">person</span> <span class="o">=</span> <span class="n">container</span><span class="o">.</span><span class="n">get_database</span><span class="p">()</span><span class="o">.</span><span class="n">get_person</span><span class="p">(</span><span class="n">person_id</span><span class="p">)</span>
+<a id="app.routers.route.get_person--source--__codelineno-0-123" name="app.routers.route.get_person--source--__codelineno-0-123"></a>    <span class="k">if</span> <span class="n">person</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+<a id="app.routers.route.get_person--source--__codelineno-0-124" name="app.routers.route.get_person--source--__codelineno-0-124"></a>        <span class="k">raise</span> <span class="n">HTTPException</span><span class="p">(</span><span class="n">status_code</span><span class="o">=</span><span class="mi">404</span><span class="p">,</span> <span class="n">detail</span><span class="o">=</span><span class="s2">"Persona non trovata"</span><span class="p">)</span>
+<a id="app.routers.route.get_person--source--__codelineno-0-125" name="app.routers.route.get_person--source--__codelineno-0-125"></a>    <span class="k">return</span> <span class="n">_person_summary</span><span class="p">(</span><span class="n">person</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h4 id="app.routers.route.get_profile" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">get_profile</span>
+
+
+</h4>
+<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">get_profile</span><span class="p">(</span><span class="n">person_id</span><span class="p">)</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Return the profile of a person; 404 if the person or the profile does not exist.</p>
+
+
+            <details class="mkdocstrings-source">
+              <summary>Source code in <code>app/routers/route.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#app.routers.route.get_profile--source--__codelineno-0-249">249</a></span>
+<span class="normal"><a href="#app.routers.route.get_profile--source--__codelineno-0-250">250</a></span>
+<span class="normal"><a href="#app.routers.route.get_profile--source--__codelineno-0-251">251</a></span>
+<span class="normal"><a href="#app.routers.route.get_profile--source--__codelineno-0-252">252</a></span>
+<span class="normal"><a href="#app.routers.route.get_profile--source--__codelineno-0-253">253</a></span>
+<span class="normal"><a href="#app.routers.route.get_profile--source--__codelineno-0-254">254</a></span>
+<span class="normal"><a href="#app.routers.route.get_profile--source--__codelineno-0-255">255</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="app.routers.route.get_profile--source--__codelineno-0-249" name="app.routers.route.get_profile--source--__codelineno-0-249"></a><span class="nd">@router</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"/api/people/</span><span class="si">{person_id}</span><span class="s2">/profile"</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"profile"</span><span class="p">])</span>
+<a id="app.routers.route.get_profile--source--__codelineno-0-250" name="app.routers.route.get_profile--source--__codelineno-0-250"></a><span class="k">def</span><span class="w"> </span><span class="nf">get_profile</span><span class="p">(</span><span class="n">person_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+<a id="app.routers.route.get_profile--source--__codelineno-0-251" name="app.routers.route.get_profile--source--__codelineno-0-251"></a><span class="w">    </span><span class="sd">"""Return the profile of a person; 404 if the person or the profile does not exist."""</span>
+<a id="app.routers.route.get_profile--source--__codelineno-0-252" name="app.routers.route.get_profile--source--__codelineno-0-252"></a>    <span class="n">person</span> <span class="o">=</span> <span class="n">container</span><span class="o">.</span><span class="n">get_database</span><span class="p">()</span><span class="o">.</span><span class="n">get_person</span><span class="p">(</span><span class="n">person_id</span><span class="p">)</span>
+<a id="app.routers.route.get_profile--source--__codelineno-0-253" name="app.routers.route.get_profile--source--__codelineno-0-253"></a>    <span class="k">if</span> <span class="n">person</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">person</span><span class="o">.</span><span class="n">profile</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+<a id="app.routers.route.get_profile--source--__codelineno-0-254" name="app.routers.route.get_profile--source--__codelineno-0-254"></a>        <span class="k">raise</span> <span class="n">HTTPException</span><span class="p">(</span><span class="n">status_code</span><span class="o">=</span><span class="mi">404</span><span class="p">,</span> <span class="n">detail</span><span class="o">=</span><span class="s2">"Profilo non trovato"</span><span class="p">)</span>
+<a id="app.routers.route.get_profile--source--__codelineno-0-255" name="app.routers.route.get_profile--source--__codelineno-0-255"></a>    <span class="k">return</span> <span class="n">person</span><span class="o">.</span><span class="n">profile</span><span class="o">.</span><span class="n">model_dump</span><span class="p">(</span><span class="n">exclude_none</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h4 id="app.routers.route.get_status" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">get_status</span>
+
+
+</h4>
+<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">get_status</span><span class="p">()</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Onboarding status: is a patient (role=user) registered, and how many people exist.</p>
+
+
+            <details class="mkdocstrings-source">
+              <summary>Source code in <code>app/routers/route.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#app.routers.route.get_status--source--__codelineno-0-94">94</a></span>
+<span class="normal"><a href="#app.routers.route.get_status--source--__codelineno-0-95">95</a></span>
+<span class="normal"><a href="#app.routers.route.get_status--source--__codelineno-0-96">96</a></span>
+<span class="normal"><a href="#app.routers.route.get_status--source--__codelineno-0-97">97</a></span>
+<span class="normal"><a href="#app.routers.route.get_status--source--__codelineno-0-98">98</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="app.routers.route.get_status--source--__codelineno-0-94" name="app.routers.route.get_status--source--__codelineno-0-94"></a><span class="nd">@router</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"/api/status"</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"system"</span><span class="p">])</span>
+<a id="app.routers.route.get_status--source--__codelineno-0-95" name="app.routers.route.get_status--source--__codelineno-0-95"></a><span class="k">def</span><span class="w"> </span><span class="nf">get_status</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+<a id="app.routers.route.get_status--source--__codelineno-0-96" name="app.routers.route.get_status--source--__codelineno-0-96"></a><span class="w">    </span><span class="sd">"""Onboarding status: is a patient (role=user) registered, and how many people exist."""</span>
+<a id="app.routers.route.get_status--source--__codelineno-0-97" name="app.routers.route.get_status--source--__codelineno-0-97"></a>    <span class="n">db</span> <span class="o">=</span> <span class="n">container</span><span class="o">.</span><span class="n">get_database</span><span class="p">()</span>
+<a id="app.routers.route.get_status--source--__codelineno-0-98" name="app.routers.route.get_status--source--__codelineno-0-98"></a>    <span class="k">return</span> <span class="p">{</span><span class="s2">"has_patient"</span><span class="p">:</span> <span class="n">db</span><span class="o">.</span><span class="n">get_patient</span><span class="p">()</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">,</span> <span class="s2">"total_people"</span><span class="p">:</span> <span class="n">db</span><span class="o">.</span><span class="n">count</span><span class="p">()}</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h4 id="app.routers.route.health" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">health</span>
+
+
+</h4>
+<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">health</span><span class="p">()</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Liveness/readiness: database reachability and gallery size.</p>
+
+
+            <details class="mkdocstrings-source">
+              <summary>Source code in <code>app/routers/route.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#app.routers.route.health--source--__codelineno-0-77">77</a></span>
+<span class="normal"><a href="#app.routers.route.health--source--__codelineno-0-78">78</a></span>
+<span class="normal"><a href="#app.routers.route.health--source--__codelineno-0-79">79</a></span>
+<span class="normal"><a href="#app.routers.route.health--source--__codelineno-0-80">80</a></span>
+<span class="normal"><a href="#app.routers.route.health--source--__codelineno-0-81">81</a></span>
+<span class="normal"><a href="#app.routers.route.health--source--__codelineno-0-82">82</a></span>
+<span class="normal"><a href="#app.routers.route.health--source--__codelineno-0-83">83</a></span>
+<span class="normal"><a href="#app.routers.route.health--source--__codelineno-0-84">84</a></span>
+<span class="normal"><a href="#app.routers.route.health--source--__codelineno-0-85">85</a></span>
+<span class="normal"><a href="#app.routers.route.health--source--__codelineno-0-86">86</a></span>
+<span class="normal"><a href="#app.routers.route.health--source--__codelineno-0-87">87</a></span>
+<span class="normal"><a href="#app.routers.route.health--source--__codelineno-0-88">88</a></span>
+<span class="normal"><a href="#app.routers.route.health--source--__codelineno-0-89">89</a></span>
+<span class="normal"><a href="#app.routers.route.health--source--__codelineno-0-90">90</a></span>
+<span class="normal"><a href="#app.routers.route.health--source--__codelineno-0-91">91</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="app.routers.route.health--source--__codelineno-0-77" name="app.routers.route.health--source--__codelineno-0-77"></a><span class="nd">@public_router</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"/health"</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"system"</span><span class="p">])</span>
+<a id="app.routers.route.health--source--__codelineno-0-78" name="app.routers.route.health--source--__codelineno-0-78"></a><span class="k">def</span><span class="w"> </span><span class="nf">health</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+<a id="app.routers.route.health--source--__codelineno-0-79" name="app.routers.route.health--source--__codelineno-0-79"></a><span class="w">    </span><span class="sd">"""Liveness/readiness: database reachability and gallery size."""</span>
+<a id="app.routers.route.health--source--__codelineno-0-80" name="app.routers.route.health--source--__codelineno-0-80"></a>    <span class="k">try</span><span class="p">:</span>
+<a id="app.routers.route.health--source--__codelineno-0-81" name="app.routers.route.health--source--__codelineno-0-81"></a>        <span class="n">db</span> <span class="o">=</span> <span class="n">container</span><span class="o">.</span><span class="n">get_database</span><span class="p">()</span>
+<a id="app.routers.route.health--source--__codelineno-0-82" name="app.routers.route.health--source--__codelineno-0-82"></a>        <span class="n">connected</span> <span class="o">=</span> <span class="n">db</span><span class="o">.</span><span class="n">is_connected</span>
+<a id="app.routers.route.health--source--__codelineno-0-83" name="app.routers.route.health--source--__codelineno-0-83"></a>        <span class="n">people</span> <span class="o">=</span> <span class="n">db</span><span class="o">.</span><span class="n">count</span><span class="p">()</span> <span class="k">if</span> <span class="n">connected</span> <span class="k">else</span> <span class="mi">0</span>
+<a id="app.routers.route.health--source--__codelineno-0-84" name="app.routers.route.health--source--__codelineno-0-84"></a>    <span class="k">except</span> <span class="n">PyMongoError</span><span class="p">:</span>
+<a id="app.routers.route.health--source--__codelineno-0-85" name="app.routers.route.health--source--__codelineno-0-85"></a>        <span class="n">connected</span><span class="p">,</span> <span class="n">people</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="mi">0</span>
+<a id="app.routers.route.health--source--__codelineno-0-86" name="app.routers.route.health--source--__codelineno-0-86"></a>    <span class="k">return</span> <span class="p">{</span>
+<a id="app.routers.route.health--source--__codelineno-0-87" name="app.routers.route.health--source--__codelineno-0-87"></a>        <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"ok"</span> <span class="k">if</span> <span class="n">connected</span> <span class="k">else</span> <span class="s2">"degraded"</span><span class="p">,</span>
+<a id="app.routers.route.health--source--__codelineno-0-88" name="app.routers.route.health--source--__codelineno-0-88"></a>        <span class="s2">"database"</span><span class="p">:</span> <span class="n">connected</span><span class="p">,</span>
+<a id="app.routers.route.health--source--__codelineno-0-89" name="app.routers.route.health--source--__codelineno-0-89"></a>        <span class="s2">"people"</span><span class="p">:</span> <span class="n">people</span><span class="p">,</span>
+<a id="app.routers.route.health--source--__codelineno-0-90" name="app.routers.route.health--source--__codelineno-0-90"></a>        <span class="s2">"version"</span><span class="p">:</span> <span class="n">api_settings</span><span class="o">.</span><span class="n">app_version</span><span class="p">,</span>
+<a id="app.routers.route.health--source--__codelineno-0-91" name="app.routers.route.health--source--__codelineno-0-91"></a>    <span class="p">}</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h4 id="app.routers.route.identify" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">identify</span>
+
+
+</h4>
+<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">identify</span><span class="p">(</span><span class="n">image</span><span class="o">=</span><span class="n">File</span><span class="p">(</span><span class="o">...</span><span class="p">))</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Detect and identify all faces in one image (same payload as the WebSocket).</p>
+
+
+            <details class="mkdocstrings-source">
+              <summary>Source code in <code>app/routers/route.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#app.routers.route.identify--source--__codelineno-0-287">287</a></span>
+<span class="normal"><a href="#app.routers.route.identify--source--__codelineno-0-288">288</a></span>
+<span class="normal"><a href="#app.routers.route.identify--source--__codelineno-0-289">289</a></span>
+<span class="normal"><a href="#app.routers.route.identify--source--__codelineno-0-290">290</a></span>
+<span class="normal"><a href="#app.routers.route.identify--source--__codelineno-0-291">291</a></span>
+<span class="normal"><a href="#app.routers.route.identify--source--__codelineno-0-292">292</a></span>
+<span class="normal"><a href="#app.routers.route.identify--source--__codelineno-0-293">293</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="app.routers.route.identify--source--__codelineno-0-287" name="app.routers.route.identify--source--__codelineno-0-287"></a><span class="nd">@router</span><span class="o">.</span><span class="n">post</span><span class="p">(</span><span class="s2">"/api/identify"</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"recognition"</span><span class="p">])</span>
+<a id="app.routers.route.identify--source--__codelineno-0-288" name="app.routers.route.identify--source--__codelineno-0-288"></a><span class="k">def</span><span class="w"> </span><span class="nf">identify</span><span class="p">(</span><span class="n">image</span><span class="p">:</span> <span class="n">UploadFile</span> <span class="o">=</span> <span class="n">File</span><span class="p">(</span><span class="o">...</span><span class="p">))</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+<a id="app.routers.route.identify--source--__codelineno-0-289" name="app.routers.route.identify--source--__codelineno-0-289"></a><span class="w">    </span><span class="sd">"""Detect and identify all faces in one image (same payload as the WebSocket)."""</span>
+<a id="app.routers.route.identify--source--__codelineno-0-290" name="app.routers.route.identify--source--__codelineno-0-290"></a>    <span class="n">result</span> <span class="o">=</span> <span class="n">identify_bytes</span><span class="p">(</span><span class="n">_read_upload</span><span class="p">(</span><span class="n">image</span><span class="p">))</span>
+<a id="app.routers.route.identify--source--__codelineno-0-291" name="app.routers.route.identify--source--__codelineno-0-291"></a>    <span class="k">if</span> <span class="n">result</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+<a id="app.routers.route.identify--source--__codelineno-0-292" name="app.routers.route.identify--source--__codelineno-0-292"></a>        <span class="k">raise</span> <span class="n">HTTPException</span><span class="p">(</span><span class="n">status_code</span><span class="o">=</span><span class="mi">400</span><span class="p">,</span> <span class="n">detail</span><span class="o">=</span><span class="s2">"Immagine non valida"</span><span class="p">)</span>
+<a id="app.routers.route.identify--source--__codelineno-0-293" name="app.routers.route.identify--source--__codelineno-0-293"></a>    <span class="k">return</span> <span class="n">result</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h4 id="app.routers.route.list_people" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">list_people</span>
+
+
+</h4>
+<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">list_people</span><span class="p">()</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>List all people (no embeddings) with their number of stored embeddings.</p>
+
+
+            <details class="mkdocstrings-source">
+              <summary>Source code in <code>app/routers/route.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#app.routers.route.list_people--source--__codelineno-0-101">101</a></span>
+<span class="normal"><a href="#app.routers.route.list_people--source--__codelineno-0-102">102</a></span>
+<span class="normal"><a href="#app.routers.route.list_people--source--__codelineno-0-103">103</a></span>
+<span class="normal"><a href="#app.routers.route.list_people--source--__codelineno-0-104">104</a></span>
+<span class="normal"><a href="#app.routers.route.list_people--source--__codelineno-0-105">105</a></span>
+<span class="normal"><a href="#app.routers.route.list_people--source--__codelineno-0-106">106</a></span>
+<span class="normal"><a href="#app.routers.route.list_people--source--__codelineno-0-107">107</a></span>
+<span class="normal"><a href="#app.routers.route.list_people--source--__codelineno-0-108">108</a></span>
+<span class="normal"><a href="#app.routers.route.list_people--source--__codelineno-0-109">109</a></span>
+<span class="normal"><a href="#app.routers.route.list_people--source--__codelineno-0-110">110</a></span>
+<span class="normal"><a href="#app.routers.route.list_people--source--__codelineno-0-111">111</a></span>
+<span class="normal"><a href="#app.routers.route.list_people--source--__codelineno-0-112">112</a></span>
+<span class="normal"><a href="#app.routers.route.list_people--source--__codelineno-0-113">113</a></span>
+<span class="normal"><a href="#app.routers.route.list_people--source--__codelineno-0-114">114</a></span>
+<span class="normal"><a href="#app.routers.route.list_people--source--__codelineno-0-115">115</a></span>
+<span class="normal"><a href="#app.routers.route.list_people--source--__codelineno-0-116">116</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="app.routers.route.list_people--source--__codelineno-0-101" name="app.routers.route.list_people--source--__codelineno-0-101"></a><span class="nd">@router</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"/api/people"</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"people"</span><span class="p">])</span>
+<a id="app.routers.route.list_people--source--__codelineno-0-102" name="app.routers.route.list_people--source--__codelineno-0-102"></a><span class="k">def</span><span class="w"> </span><span class="nf">list_people</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">dict</span><span class="p">]:</span>
+<a id="app.routers.route.list_people--source--__codelineno-0-103" name="app.routers.route.list_people--source--__codelineno-0-103"></a><span class="w">    </span><span class="sd">"""List all people (no embeddings) with their number of stored embeddings."""</span>
+<a id="app.routers.route.list_people--source--__codelineno-0-104" name="app.routers.route.list_people--source--__codelineno-0-104"></a>    <span class="k">return</span> <span class="p">[</span>
+<a id="app.routers.route.list_people--source--__codelineno-0-105" name="app.routers.route.list_people--source--__codelineno-0-105"></a>        <span class="p">{</span>
+<a id="app.routers.route.list_people--source--__codelineno-0-106" name="app.routers.route.list_people--source--__codelineno-0-106"></a>            <span class="s2">"id"</span><span class="p">:</span> <span class="nb">str</span><span class="p">(</span><span class="n">d</span><span class="p">[</span><span class="s2">"_id"</span><span class="p">]),</span>
+<a id="app.routers.route.list_people--source--__codelineno-0-107" name="app.routers.route.list_people--source--__codelineno-0-107"></a>            <span class="s2">"name"</span><span class="p">:</span> <span class="n">d</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"name"</span><span class="p">),</span>
+<a id="app.routers.route.list_people--source--__codelineno-0-108" name="app.routers.route.list_people--source--__codelineno-0-108"></a>            <span class="s2">"surname"</span><span class="p">:</span> <span class="n">d</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"surname"</span><span class="p">),</span>
+<a id="app.routers.route.list_people--source--__codelineno-0-109" name="app.routers.route.list_people--source--__codelineno-0-109"></a>            <span class="s2">"birthday"</span><span class="p">:</span> <span class="n">d</span><span class="p">[</span><span class="s2">"birthday"</span><span class="p">]</span><span class="o">.</span><span class="n">date</span><span class="p">()</span><span class="o">.</span><span class="n">isoformat</span><span class="p">()</span> <span class="k">if</span> <span class="n">d</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"birthday"</span><span class="p">)</span> <span class="k">else</span> <span class="kc">None</span><span class="p">,</span>
+<a id="app.routers.route.list_people--source--__codelineno-0-110" name="app.routers.route.list_people--source--__codelineno-0-110"></a>            <span class="s2">"relationship"</span><span class="p">:</span> <span class="n">d</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"relationship"</span><span class="p">),</span>
+<a id="app.routers.route.list_people--source--__codelineno-0-111" name="app.routers.route.list_people--source--__codelineno-0-111"></a>            <span class="s2">"role"</span><span class="p">:</span> <span class="n">d</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"role"</span><span class="p">),</span>
+<a id="app.routers.route.list_people--source--__codelineno-0-112" name="app.routers.route.list_people--source--__codelineno-0-112"></a>            <span class="s2">"encodings"</span><span class="p">:</span> <span class="n">d</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"encodings"</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span>
+<a id="app.routers.route.list_people--source--__codelineno-0-113" name="app.routers.route.list_people--source--__codelineno-0-113"></a>            <span class="s2">"has_profile"</span><span class="p">:</span> <span class="n">d</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"has_profile"</span><span class="p">,</span> <span class="kc">False</span><span class="p">),</span>
+<a id="app.routers.route.list_people--source--__codelineno-0-114" name="app.routers.route.list_people--source--__codelineno-0-114"></a>        <span class="p">}</span>
+<a id="app.routers.route.list_people--source--__codelineno-0-115" name="app.routers.route.list_people--source--__codelineno-0-115"></a>        <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">container</span><span class="o">.</span><span class="n">get_database</span><span class="p">()</span><span class="o">.</span><span class="n">list_people</span><span class="p">()</span>
+<a id="app.routers.route.list_people--source--__codelineno-0-116" name="app.routers.route.list_people--source--__codelineno-0-116"></a>    <span class="p">]</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h4 id="app.routers.route.meta" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">meta</span>
+
+
+</h4>
+<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">meta</span><span class="p">()</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Allowed enum values, active threshold and upload limits (for building clients).</p>
+
+
+            <details class="mkdocstrings-source">
+              <summary>Source code in <code>app/routers/route.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#app.routers.route.meta--source--__codelineno-0-310">310</a></span>
+<span class="normal"><a href="#app.routers.route.meta--source--__codelineno-0-311">311</a></span>
+<span class="normal"><a href="#app.routers.route.meta--source--__codelineno-0-312">312</a></span>
+<span class="normal"><a href="#app.routers.route.meta--source--__codelineno-0-313">313</a></span>
+<span class="normal"><a href="#app.routers.route.meta--source--__codelineno-0-314">314</a></span>
+<span class="normal"><a href="#app.routers.route.meta--source--__codelineno-0-315">315</a></span>
+<span class="normal"><a href="#app.routers.route.meta--source--__codelineno-0-316">316</a></span>
+<span class="normal"><a href="#app.routers.route.meta--source--__codelineno-0-317">317</a></span>
+<span class="normal"><a href="#app.routers.route.meta--source--__codelineno-0-318">318</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="app.routers.route.meta--source--__codelineno-0-310" name="app.routers.route.meta--source--__codelineno-0-310"></a><span class="nd">@router</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"/api/meta"</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"system"</span><span class="p">])</span>
+<a id="app.routers.route.meta--source--__codelineno-0-311" name="app.routers.route.meta--source--__codelineno-0-311"></a><span class="k">def</span><span class="w"> </span><span class="nf">meta</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+<a id="app.routers.route.meta--source--__codelineno-0-312" name="app.routers.route.meta--source--__codelineno-0-312"></a><span class="w">    </span><span class="sd">"""Allowed enum values, active threshold and upload limits (for building clients)."""</span>
+<a id="app.routers.route.meta--source--__codelineno-0-313" name="app.routers.route.meta--source--__codelineno-0-313"></a>    <span class="k">return</span> <span class="p">{</span>
+<a id="app.routers.route.meta--source--__codelineno-0-314" name="app.routers.route.meta--source--__codelineno-0-314"></a>        <span class="o">**</span><span class="n">_enums</span><span class="p">(),</span>
+<a id="app.routers.route.meta--source--__codelineno-0-315" name="app.routers.route.meta--source--__codelineno-0-315"></a>        <span class="s2">"tollerance"</span><span class="p">:</span> <span class="n">api_settings</span><span class="o">.</span><span class="n">tollerance</span><span class="p">,</span>
+<a id="app.routers.route.meta--source--__codelineno-0-316" name="app.routers.route.meta--source--__codelineno-0-316"></a>        <span class="s2">"max_photos"</span><span class="p">:</span> <span class="n">api_settings</span><span class="o">.</span><span class="n">max_photos</span><span class="p">,</span>
+<a id="app.routers.route.meta--source--__codelineno-0-317" name="app.routers.route.meta--source--__codelineno-0-317"></a>        <span class="s2">"max_upload_mb"</span><span class="p">:</span> <span class="n">api_settings</span><span class="o">.</span><span class="n">max_upload_mb</span><span class="p">,</span>
+<a id="app.routers.route.meta--source--__codelineno-0-318" name="app.routers.route.meta--source--__codelineno-0-318"></a>    <span class="p">}</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h4 id="app.routers.route.put_profile" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">put_profile</span>
+
+
+</h4>
+<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">put_profile</span><span class="p">(</span><span class="n">person_id</span><span class="p">,</span> <span class="n">profile</span><span class="p">)</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Replace the profile (transcript, summary, facts, language) of a person.</p>
+
+
+            <details class="mkdocstrings-source">
+              <summary>Source code in <code>app/routers/route.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#app.routers.route.put_profile--source--__codelineno-0-238">238</a></span>
+<span class="normal"><a href="#app.routers.route.put_profile--source--__codelineno-0-239">239</a></span>
+<span class="normal"><a href="#app.routers.route.put_profile--source--__codelineno-0-240">240</a></span>
+<span class="normal"><a href="#app.routers.route.put_profile--source--__codelineno-0-241">241</a></span>
+<span class="normal"><a href="#app.routers.route.put_profile--source--__codelineno-0-242">242</a></span>
+<span class="normal"><a href="#app.routers.route.put_profile--source--__codelineno-0-243">243</a></span>
+<span class="normal"><a href="#app.routers.route.put_profile--source--__codelineno-0-244">244</a></span>
+<span class="normal"><a href="#app.routers.route.put_profile--source--__codelineno-0-245">245</a></span>
+<span class="normal"><a href="#app.routers.route.put_profile--source--__codelineno-0-246">246</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="app.routers.route.put_profile--source--__codelineno-0-238" name="app.routers.route.put_profile--source--__codelineno-0-238"></a><span class="nd">@router</span><span class="o">.</span><span class="n">put</span><span class="p">(</span><span class="s2">"/api/people/</span><span class="si">{person_id}</span><span class="s2">/profile"</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"profile"</span><span class="p">])</span>
+<a id="app.routers.route.put_profile--source--__codelineno-0-239" name="app.routers.route.put_profile--source--__codelineno-0-239"></a><span class="k">def</span><span class="w"> </span><span class="nf">put_profile</span><span class="p">(</span><span class="n">person_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">profile</span><span class="p">:</span> <span class="n">Profile</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+<a id="app.routers.route.put_profile--source--__codelineno-0-240" name="app.routers.route.put_profile--source--__codelineno-0-240"></a><span class="w">    </span><span class="sd">"""Replace the profile (transcript, summary, facts, language) of a person."""</span>
+<a id="app.routers.route.put_profile--source--__codelineno-0-241" name="app.routers.route.put_profile--source--__codelineno-0-241"></a>    <span class="n">data</span> <span class="o">=</span> <span class="n">profile</span><span class="o">.</span><span class="n">model_dump</span><span class="p">(</span><span class="n">exclude_none</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">exclude</span><span class="o">=</span><span class="p">{</span><span class="s2">"updated_at"</span><span class="p">})</span>
+<a id="app.routers.route.put_profile--source--__codelineno-0-242" name="app.routers.route.put_profile--source--__codelineno-0-242"></a>    <span class="n">data</span><span class="p">[</span><span class="s2">"updated_at"</span><span class="p">]</span> <span class="o">=</span> <span class="n">datetime</span><span class="o">.</span><span class="n">now</span><span class="p">(</span><span class="n">timezone</span><span class="o">.</span><span class="n">utc</span><span class="p">)</span>
+<a id="app.routers.route.put_profile--source--__codelineno-0-243" name="app.routers.route.put_profile--source--__codelineno-0-243"></a>    <span class="n">person</span> <span class="o">=</span> <span class="n">container</span><span class="o">.</span><span class="n">get_database</span><span class="p">()</span><span class="o">.</span><span class="n">set_profile</span><span class="p">(</span><span class="n">person_id</span><span class="p">,</span> <span class="n">data</span><span class="p">)</span>
+<a id="app.routers.route.put_profile--source--__codelineno-0-244" name="app.routers.route.put_profile--source--__codelineno-0-244"></a>    <span class="k">if</span> <span class="n">person</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+<a id="app.routers.route.put_profile--source--__codelineno-0-245" name="app.routers.route.put_profile--source--__codelineno-0-245"></a>        <span class="k">raise</span> <span class="n">HTTPException</span><span class="p">(</span><span class="n">status_code</span><span class="o">=</span><span class="mi">404</span><span class="p">,</span> <span class="n">detail</span><span class="o">=</span><span class="s2">"Persona non trovata"</span><span class="p">)</span>
+<a id="app.routers.route.put_profile--source--__codelineno-0-246" name="app.routers.route.put_profile--source--__codelineno-0-246"></a>    <span class="k">return</span> <span class="n">_person_summary</span><span class="p">(</span><span class="n">person</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h4 id="app.routers.route.reload_gallery" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">reload_gallery</span>
+
+
+</h4>
+<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">reload_gallery</span><span class="p">()</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Rebuild the recognition gallery from MongoDB (after editing the DB externally).</p>
+
+
+            <details class="mkdocstrings-source">
+              <summary>Source code in <code>app/routers/route.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#app.routers.route.reload_gallery--source--__codelineno-0-321">321</a></span>
+<span class="normal"><a href="#app.routers.route.reload_gallery--source--__codelineno-0-322">322</a></span>
+<span class="normal"><a href="#app.routers.route.reload_gallery--source--__codelineno-0-323">323</a></span>
+<span class="normal"><a href="#app.routers.route.reload_gallery--source--__codelineno-0-324">324</a></span>
+<span class="normal"><a href="#app.routers.route.reload_gallery--source--__codelineno-0-325">325</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="app.routers.route.reload_gallery--source--__codelineno-0-321" name="app.routers.route.reload_gallery--source--__codelineno-0-321"></a><span class="nd">@router</span><span class="o">.</span><span class="n">post</span><span class="p">(</span><span class="s2">"/api/reload"</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"system"</span><span class="p">])</span>
+<a id="app.routers.route.reload_gallery--source--__codelineno-0-322" name="app.routers.route.reload_gallery--source--__codelineno-0-322"></a><span class="k">def</span><span class="w"> </span><span class="nf">reload_gallery</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+<a id="app.routers.route.reload_gallery--source--__codelineno-0-323" name="app.routers.route.reload_gallery--source--__codelineno-0-323"></a><span class="w">    </span><span class="sd">"""Rebuild the recognition gallery from MongoDB (after editing the DB externally)."""</span>
+<a id="app.routers.route.reload_gallery--source--__codelineno-0-324" name="app.routers.route.reload_gallery--source--__codelineno-0-324"></a>    <span class="n">container</span><span class="o">.</span><span class="n">reload_engine</span><span class="p">()</span>
+<a id="app.routers.route.reload_gallery--source--__codelineno-0-325" name="app.routers.route.reload_gallery--source--__codelineno-0-325"></a>    <span class="k">return</span> <span class="p">{</span><span class="s2">"embeddings"</span><span class="p">:</span> <span class="n">container</span><span class="o">.</span><span class="n">get_engine</span><span class="p">()</span><span class="o">.</span><span class="n">embeddings_count</span><span class="p">}</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h4 id="app.routers.route.require_api_key" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">require_api_key</span>
+
+
+</h4>
+<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">require_api_key</span><span class="p">(</span><span class="n">x_api_key</span><span class="o">=</span><span class="n">Header</span><span class="p">(</span><span class="n">default</span><span class="o">=</span><span class="kc">None</span><span class="p">))</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Reject the request unless <code>X-API-Key</code> matches <code>APP_API_KEY</code> (no-op if unset).</p>
+
+
+            <details class="mkdocstrings-source">
+              <summary>Source code in <code>app/routers/route.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#app.routers.route.require_api_key--source--__codelineno-0-20">20</a></span>
+<span class="normal"><a href="#app.routers.route.require_api_key--source--__codelineno-0-21">21</a></span>
+<span class="normal"><a href="#app.routers.route.require_api_key--source--__codelineno-0-22">22</a></span>
+<span class="normal"><a href="#app.routers.route.require_api_key--source--__codelineno-0-23">23</a></span>
+<span class="normal"><a href="#app.routers.route.require_api_key--source--__codelineno-0-24">24</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="app.routers.route.require_api_key--source--__codelineno-0-20" name="app.routers.route.require_api_key--source--__codelineno-0-20"></a><span class="k">def</span><span class="w"> </span><span class="nf">require_api_key</span><span class="p">(</span><span class="n">x_api_key</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="n">Header</span><span class="p">(</span><span class="n">default</span><span class="o">=</span><span class="kc">None</span><span class="p">))</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<a id="app.routers.route.require_api_key--source--__codelineno-0-21" name="app.routers.route.require_api_key--source--__codelineno-0-21"></a><span class="w">    </span><span class="sd">"""Reject the request unless ``X-API-Key`` matches ``APP_API_KEY`` (no-op if unset)."""</span>
+<a id="app.routers.route.require_api_key--source--__codelineno-0-22" name="app.routers.route.require_api_key--source--__codelineno-0-22"></a>    <span class="n">expected</span> <span class="o">=</span> <span class="n">api_settings</span><span class="o">.</span><span class="n">api_key</span>
+<a id="app.routers.route.require_api_key--source--__codelineno-0-23" name="app.routers.route.require_api_key--source--__codelineno-0-23"></a>    <span class="k">if</span> <span class="n">expected</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">secrets</span><span class="o">.</span><span class="n">compare_digest</span><span class="p">(</span><span class="n">x_api_key</span> <span class="ow">or</span> <span class="s2">""</span><span class="p">,</span> <span class="n">expected</span><span class="p">):</span>
+<a id="app.routers.route.require_api_key--source--__codelineno-0-24" name="app.routers.route.require_api_key--source--__codelineno-0-24"></a>        <span class="k">raise</span> <span class="n">HTTPException</span><span class="p">(</span><span class="n">status_code</span><span class="o">=</span><span class="mi">401</span><span class="p">,</span> <span class="n">detail</span><span class="o">=</span><span class="s2">"API key mancante o non valida"</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h4 id="app.routers.route.update_person" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">update_person</span>
+
+
+</h4>
+<div class="doc-signature highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">update_person</span><span class="p">(</span><span class="n">person_id</span><span class="p">,</span> <span class="n">update</span><span class="p">)</span>
+</code></pre></div>
+
+    <div class="doc doc-contents ">
+
+        <p>Change name, surname, birthday or relationship. Role and embeddings are untouched.</p>
+
+
+            <details class="mkdocstrings-source">
+              <summary>Source code in <code>app/routers/route.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#app.routers.route.update_person--source--__codelineno-0-217">217</a></span>
+<span class="normal"><a href="#app.routers.route.update_person--source--__codelineno-0-218">218</a></span>
+<span class="normal"><a href="#app.routers.route.update_person--source--__codelineno-0-219">219</a></span>
+<span class="normal"><a href="#app.routers.route.update_person--source--__codelineno-0-220">220</a></span>
+<span class="normal"><a href="#app.routers.route.update_person--source--__codelineno-0-221">221</a></span>
+<span class="normal"><a href="#app.routers.route.update_person--source--__codelineno-0-222">222</a></span>
+<span class="normal"><a href="#app.routers.route.update_person--source--__codelineno-0-223">223</a></span>
+<span class="normal"><a href="#app.routers.route.update_person--source--__codelineno-0-224">224</a></span>
+<span class="normal"><a href="#app.routers.route.update_person--source--__codelineno-0-225">225</a></span>
+<span class="normal"><a href="#app.routers.route.update_person--source--__codelineno-0-226">226</a></span>
+<span class="normal"><a href="#app.routers.route.update_person--source--__codelineno-0-227">227</a></span>
+<span class="normal"><a href="#app.routers.route.update_person--source--__codelineno-0-228">228</a></span>
+<span class="normal"><a href="#app.routers.route.update_person--source--__codelineno-0-229">229</a></span>
+<span class="normal"><a href="#app.routers.route.update_person--source--__codelineno-0-230">230</a></span>
+<span class="normal"><a href="#app.routers.route.update_person--source--__codelineno-0-231">231</a></span>
+<span class="normal"><a href="#app.routers.route.update_person--source--__codelineno-0-232">232</a></span>
+<span class="normal"><a href="#app.routers.route.update_person--source--__codelineno-0-233">233</a></span>
+<span class="normal"><a href="#app.routers.route.update_person--source--__codelineno-0-234">234</a></span>
+<span class="normal"><a href="#app.routers.route.update_person--source--__codelineno-0-235">235</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="app.routers.route.update_person--source--__codelineno-0-217" name="app.routers.route.update_person--source--__codelineno-0-217"></a><span class="nd">@router</span><span class="o">.</span><span class="n">patch</span><span class="p">(</span><span class="s2">"/api/people/</span><span class="si">{person_id}</span><span class="s2">"</span><span class="p">,</span> <span class="n">tags</span><span class="o">=</span><span class="p">[</span><span class="s2">"people"</span><span class="p">])</span>
+<a id="app.routers.route.update_person--source--__codelineno-0-218" name="app.routers.route.update_person--source--__codelineno-0-218"></a><span class="k">def</span><span class="w"> </span><span class="nf">update_person</span><span class="p">(</span><span class="n">person_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">update</span><span class="p">:</span> <span class="n">PersonUpdate</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+<a id="app.routers.route.update_person--source--__codelineno-0-219" name="app.routers.route.update_person--source--__codelineno-0-219"></a><span class="w">    </span><span class="sd">"""Change name, surname, birthday or relationship. Role and embeddings are untouched."""</span>
+<a id="app.routers.route.update_person--source--__codelineno-0-220" name="app.routers.route.update_person--source--__codelineno-0-220"></a>    <span class="n">db</span> <span class="o">=</span> <span class="n">container</span><span class="o">.</span><span class="n">get_database</span><span class="p">()</span>
+<a id="app.routers.route.update_person--source--__codelineno-0-221" name="app.routers.route.update_person--source--__codelineno-0-221"></a>    <span class="n">person</span> <span class="o">=</span> <span class="n">db</span><span class="o">.</span><span class="n">get_person</span><span class="p">(</span><span class="n">person_id</span><span class="p">)</span>
+<a id="app.routers.route.update_person--source--__codelineno-0-222" name="app.routers.route.update_person--source--__codelineno-0-222"></a>    <span class="k">if</span> <span class="n">person</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+<a id="app.routers.route.update_person--source--__codelineno-0-223" name="app.routers.route.update_person--source--__codelineno-0-223"></a>        <span class="k">raise</span> <span class="n">HTTPException</span><span class="p">(</span><span class="n">status_code</span><span class="o">=</span><span class="mi">404</span><span class="p">,</span> <span class="n">detail</span><span class="o">=</span><span class="s2">"Persona non trovata"</span><span class="p">)</span>
+<a id="app.routers.route.update_person--source--__codelineno-0-224" name="app.routers.route.update_person--source--__codelineno-0-224"></a>    <span class="n">changes</span> <span class="o">=</span> <span class="n">update</span><span class="o">.</span><span class="n">model_dump</span><span class="p">(</span><span class="n">exclude_none</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<a id="app.routers.route.update_person--source--__codelineno-0-225" name="app.routers.route.update_person--source--__codelineno-0-225"></a>    <span class="k">if</span> <span class="ow">not</span> <span class="n">changes</span><span class="p">:</span>
+<a id="app.routers.route.update_person--source--__codelineno-0-226" name="app.routers.route.update_person--source--__codelineno-0-226"></a>        <span class="k">raise</span> <span class="n">HTTPException</span><span class="p">(</span><span class="n">status_code</span><span class="o">=</span><span class="mi">400</span><span class="p">,</span> <span class="n">detail</span><span class="o">=</span><span class="s2">"Nessun campo da aggiornare"</span><span class="p">)</span>
+<a id="app.routers.route.update_person--source--__codelineno-0-227" name="app.routers.route.update_person--source--__codelineno-0-227"></a>    <span class="k">try</span><span class="p">:</span>
+<a id="app.routers.route.update_person--source--__codelineno-0-228" name="app.routers.route.update_person--source--__codelineno-0-228"></a>        <span class="n">Person</span><span class="o">.</span><span class="n">model_validate</span><span class="p">({</span><span class="o">**</span><span class="n">person</span><span class="o">.</span><span class="n">model_dump</span><span class="p">(</span><span class="n">by_alias</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span> <span class="o">**</span><span class="n">changes</span><span class="p">})</span>
+<a id="app.routers.route.update_person--source--__codelineno-0-229" name="app.routers.route.update_person--source--__codelineno-0-229"></a>    <span class="k">except</span> <span class="ne">ValueError</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="app.routers.route.update_person--source--__codelineno-0-230" name="app.routers.route.update_person--source--__codelineno-0-230"></a>        <span class="k">raise</span> <span class="n">HTTPException</span><span class="p">(</span><span class="n">status_code</span><span class="o">=</span><span class="mi">400</span><span class="p">,</span> <span class="n">detail</span><span class="o">=</span><span class="nb">str</span><span class="p">(</span><span class="n">e</span><span class="p">))</span>
+<a id="app.routers.route.update_person--source--__codelineno-0-231" name="app.routers.route.update_person--source--__codelineno-0-231"></a>    <span class="k">if</span> <span class="s2">"relationship"</span> <span class="ow">in</span> <span class="n">changes</span><span class="p">:</span>
+<a id="app.routers.route.update_person--source--__codelineno-0-232" name="app.routers.route.update_person--source--__codelineno-0-232"></a>        <span class="n">changes</span><span class="p">[</span><span class="s2">"relationship"</span><span class="p">]</span> <span class="o">=</span> <span class="n">changes</span><span class="p">[</span><span class="s2">"relationship"</span><span class="p">]</span><span class="o">.</span><span class="n">value</span>
+<a id="app.routers.route.update_person--source--__codelineno-0-233" name="app.routers.route.update_person--source--__codelineno-0-233"></a>    <span class="n">updated</span> <span class="o">=</span> <span class="n">db</span><span class="o">.</span><span class="n">update_person</span><span class="p">(</span><span class="n">person_id</span><span class="p">,</span> <span class="n">changes</span><span class="p">)</span>
+<a id="app.routers.route.update_person--source--__codelineno-0-234" name="app.routers.route.update_person--source--__codelineno-0-234"></a>    <span class="n">container</span><span class="o">.</span><span class="n">reload_engine</span><span class="p">()</span>  <span class="c1"># identification results carry these fields</span>
+<a id="app.routers.route.update_person--source--__codelineno-0-235" name="app.routers.route.update_person--source--__codelineno-0-235"></a>    <span class="k">return</span> <span class="n">_person_summary</span><span class="p">(</span><span class="n">updated</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+
+
+  </div>
+
     </div>
 
 </div>
@@ -1551,10 +3178,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.suggest", "search.highlight", "content.code.annotate"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.suggest", "search.highlight", "content.code.annotate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
